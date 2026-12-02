@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finnish–Arabic Comparative Phonetic & Semantic Lexicon (v2.5)</title>
+  <style>
+    :root {
+      --primary: #0f3d5e;
+      --primary-light: #1e5f8a;
+      --accent: #0f766e;
+      --gold: #b45309;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #cbd5e1;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #0f3d5e 100%);
+      color: #fff;
+      padding: 20px 16px;
+      text-align: center;
+      position: relative;
+    }
+    .lang-switch {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.4);
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 0.85rem;
+    }
+    html[dir="ltr"] .lang-switch { left: auto; right: 12px; }
+    header h1 { margin: 18px 0 6px; font-size: 1.45rem; }
+    header p { margin: 0; font-size: 0.92rem; opacity: 0.9; }
+    .container { max-width: 960px; margin: 0 auto; padding: 16px; }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    .tab-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      color: var(--primary);
+      transition: 0.2s;
+      font-size: 0.92rem;
+    }
+    .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .tts-bar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .status-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: bold;
+      background: #dcfce7;
+      color: #166534;
+    }
+    .status-badge.warn { background: #fef3c7; color: #92400e; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .formula-box {
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-family: monospace;
+      font-size: 0.95rem;
+      margin: 8px 0;
+      direction: ltr;
+      text-align: center;
+      color: var(--primary);
+      font-weight: bold;
+    }
+    .filters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      background: #fff;
+    }
+    .entry-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+    }
+    .entry-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .entry-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .id-tag { font-weight: bold; color: var(--muted); font-size: 0.85rem; }
+    .tier-badge {
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: bold;
+    }
+    .t1 { background: #dcfce7; color: #166534; }
+    .t2 { background: #dbeafe; color: #1e40af; }
+    .t3 { background: #fef3c7; color: #92400e; }
+    .t4 { background: #f1f5f9; color: #475569; }
+    .words-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 8px 0;
+      padding: 8px;
+      background: #f8fafc;
+      border-radius: 8px;
+    }
+    .fi-word { font-size: 1.2rem; font-weight: 800; color: var(--primary); direction: ltr; }
+    .ar-word { font-size: 1.25rem; font-weight: 800; color: var(--accent); direction: rtl; }
+    .tts-actions { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+    .btn-sm {
+      border: 1px solid var(--border);
+      background: #fff;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .btn-sm:hover { background: #f1f5f9; }
+    .btn-dual { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+    .quiz-option {
+      display: block;
+      width: 100%;
+      text-align: inherit;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fff;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    .quiz-option.correct { background: #dcfce7; border-color: #22c55e; color: #14532d; }
+    .quiz-option.wrong { background: #fee2e2; border-color: #ef4444; color: #7f1d1d; }
+    .hidden { display: none !important; }
+    .fallback-box {
+      background: #fffbeb;
+      border: 1px dashed #f59e0b;
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <button class="lang-switch" onclick="toggleLang()" id="langBtn">English 🌐</button>
+  <h1 id="appTitle">المعجم المقارن الصوتي والدلالي الفنلندي–العربي (v2.5)</h1>
+  <p id="appSubtitle">منصة تعليمية تفاعلية مدعومة بالتحميل التلقائي (250 مدخلاً) والنطق الصوتي المزدوج (TTS)</p>
+</header>
+
+<div class="container">
+  <div class="tts-bar">
+    <div>
+      <strong id="ttsLabel">🔊 محرك النطق الصوتي المزدوج (fi-FI / ar-SA)</strong>
+      <div style="margin-top:4px;">
+        <span id="dbStatus" class="status-badge">⏳ جاري تحميل قاعدة البيانات (250 مدخلاً)...</span>
+      </div>
+    </div>
+    <div style="display:flex; gap:8px; align-items:center;">
+      <label for="rateSelect" id="rateLabel" style="font-size:0.85rem;">السرعة:</label>
+      <select id="rateSelect" style="width:auto; padding:6px;">
+        <option value="0.7">0.7x</option>
+        <option value="0.9" selected>0.9x</option>
+        <option value="1.1">1.1x</option>
+      </select>
+      <button class="btn-sm btn-dual" onclick="testTTS()" id="testBtn">🔔 اختبار الصوت</button>
+    </div>
+  </div>
+
+  <div id="fallbackBox" class="fallback-box hidden">
+    <p id="fallbackMsg" style="margin:0 0 8px; font-weight:bold; color:#92400e;">
+      ⚠️ تعذر العثور على ملف JSON تلقائياً في الخادم. يمكنك تحديد ملف Finnish_Arabic_Lexicon_v2_5_Database.json يدوياً:
+    </p>
+    <input type="file" id="jsonFileInput" accept=".json" style="max-width:320px;" />
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('laws')" id="tabLaws">1. مختبر القوانين السبعة</button>
+    <button class="tab-btn" onclick="switchTab('lexicon')" id="tabLexicon">2. المعجم الناطق (250 مدخلاً)</button>
+    <button class="tab-btn" onclick="switchTab('quiz')" id="tabQuiz">3. تحدي الاستنتاج السمعي</button>
+  </div>
+
+  <!-- TAB 1: PHONETIC LAWS -->
+  <div id="section-laws"></div>
+
+  <!-- TAB 2: LEXICON -->
+  <div id="section-lexicon" class="hidden">
+    <div class="filters">
+      <input type="text" id="searchInput" oninput="renderLexicon()" placeholder="ابحث بالكلمة الفنلندية أو العربية أو المعنى..." />
+      <select id="tierFilter" onchange="renderLexicon()">
+        <option value="ALL">جميع المستويات الصوتية (1 - 4)</option>
+        <option value="1">Tier 1 — تطابق شبه تام</option>
+        <option value="2">Tier 2 — تقابل بنيوي قوي</option>
+        <option value="3">Tier 3 — رنين جذري ودلالي</option>
+        <option value="4">Tier 4 — رمزية ومحاكاة صوتية</option>
+      </select>
+      <select id="lawFilter" onchange="renderLexicon()">
+        <option value="ALL">جميع القوانين الصوتية (1 - 7)</option>
+        <option value="1">قانون 1: اختزال الحلقية والطبقية</option>
+        <option value="2">قانون 2: التبادل الشفوي المغلق</option>
+        <option value="3">قانون 3: نزع الإطباق والتفخيم</option>
+        <option value="4">قانون 4: المحاكاة الصوتية الحسية</option>
+        <option value="5">قانون 5: القلب المكاني للأصوات السائلة</option>
+        <option value="6">قانون 6: التناغم الصائتي والتليين</option>
+        <option value="7">قانون 7: التضعيف الصامتي وتدرج الصوامت</option>
+      </select>
+    </div>
+    <div id="countDisplay" style="margin-bottom:10px; font-weight:bold; color:var(--primary);"></div>
+    <div class="entry-grid" id="lexiconGrid"></div>
+  </div>
+
+  <!-- TAB 3: QUIZ -->
+  <div id="section-quiz" class="hidden">
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <strong id="quizScore">النتيجة: 0 / 0</strong>
+        <button class="btn-sm btn-dual" onclick="nextQuestion()" id="nextQBtn">سؤال جديد ↻</button>
+      </div>
+      <div id="quizPrompt" style="font-size:1.1rem; margin-bottom:12px;"></div>
+      <div id="quizOptions"></div>
+      <div id="quizFeedback" style="margin-top:10px; font-weight:bold;"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+let currentLang = 'ar';
+let entries = [];
+let laws = [];
+let quizScore = 0, quizTotal = 0, currentAnswer = null;
+
+const defaultLaws = [
+  { id: 1, title_ar: "1. قانون اختزال الأصوات الحلقية والطبقية", title_en: "1. Guttural & Uvular Reduction Law", formula: "(ق / خ / غ) ↔ K  |  (ح / ع) ↔ H / Ø", desc_ar: "تفتقر الفنلندية لمخارج الحلق وأقصى اللسان، فتُسقط الأصوات العربية المفخمة والحلقية على أقرب مخرج طبقي (K) أو حنجري (H).", desc_en: "Finnish lacks pharyngeal and uvular articulations, mapping Arabic uvulars/velars to K and pharyngeals to H or front vowels.", examples: "kahvi (قهوة) • kevyt (خفيف) • elämä (عالم)" },
+  { id: 2, title_ar: "2. قانون التبادل الشفوي المغلق", title_en: "2. Bilabial–Labiodental Shift Law", formula: "(ب / ف / م / و) ↔ (P / V / M)", desc_ar: "تستبدل الفنلندية الباء المجهورة بـ P وتستخدم V بين الفاء والواو، مما يخلق تبادلاً منتظماً بين الأصوات الشفوية.", desc_en: "Native Finnish replaces voiced B with P and maps F/W to V, generating systematic labial correspondences.", examples: "puhua (باح/بخّ) • vanha (فانٍ) • veli (وليّ)" },
+  { id: 3, title_ar: "3. قانون نزع الإطباق والتفخيم", title_en: "3. De-emphasis / Fronting Law", formula: "(ص / ط / ض / ظ) ↔ (S / T / D)", desc_ar: "تتحول الصوامت العربية المطبقة المفخمة إلى نظائرها المرققة في الفنلندية مع الحفاظ على المخرج الأسناني.", desc_en: "Arabic emphatic consonants shift to plain alveolar counterparts in Finnish while preserving place of articulation.", examples: "soittaa (صوّت) • satu (أسطورة) • takki (طاقية)" },
+  { id: 4, title_ar: "4. قانون المحاكاة الصوتية الحسية", title_en: "4. Onomatopoeic & Kinaesthetic Law", formula: "Sound Symbolism ↔ Articulation", desc_ar: "تلتقي الجذور في محاكاة أصوات الطبيعة وحركة الهواء والماء والاحتكاك الفيزيائي.", desc_en: "Roots converge cross-linguistically when imitating natural acoustic phenomena, airflow, water, or friction.", examples: "tippua (طبطب) • suhista (وسوس/هسّ) • jylistä (جلجل)" },
+  { id: 5, title_ar: "5. قانون القلب المكاني للأصوات السائلة", title_en: "5. Liquid & Sibilant Metathesis Law", formula: "(ل / ر / س / ب) Permutation", desc_ar: "تتبادل الأصوات السائلة والصفيرية مواقعها داخل البنية المقطعية مع ثبات الجذر الدلالي.", desc_en: "Liquids and sibilants transpose positions across syllables while retaining the core consonantal skeleton.", examples: "sipuli (بصل) • pilvi (وبل) • lääkäri (راقٍ)" },
+  { id: 6, title_ar: "6. قانون التناغم الصائتي وتليين الوسط", title_en: "6. Vowel Harmony & Softening Law", formula: "Front (Ä, Ö, Y) vs. Back (A, O, U)", desc_ar: "تستقطب الجذور الممالة صوائت أمامية في الفنلندية، بينما تستقطب الجذور المفخمة صوائت خلفية.", desc_en: "Front-palatalized roots attract Finnish front vowels (ä, ö, y), whereas emphatic roots attract back vowels (a, o, u).", examples: "elämä (عالم) • kahvi (قهوة) • kuppi (كوب)" },
+  { id: 7, title_ar: "7. قانون التضعيف الصامتي وتدرج الصوامت", title_en: "7. Gemination & Consonant Gradation Law", formula: "Closed/Geminate ↔ (pp / tt / kk)", desc_ar: "تُضاعف الفنلندية الصامت الانفجاري لتثبيت المقطع القصير المقترض وتطبيق نظام تدرج الصوامت.", desc_en: "Finnish geminates stops (pp, tt, kk) to stabilize borrowed closed syllables and maintain quantitative gradation.", examples: "kuppi (كوب) • seppä (سبّاك) • takki (طاقية)" }
+];
+
+const sampleEntries = [
+  { id: "001", tier: 1, finnish: "kahvi", meaning_en: "Coffee", arabic: "قَهْوَة", domain: "Food & Drink", laws: [1, 2, 6] },
+  { id: "002", tier: 1, finnish: "sokeri", meaning_en: "Sugar", arabic: "سُكَّر", domain: "Food & Drink", laws: [6] },
+  { id: "003", tier: 1, finnish: "kuppi", meaning_en: "Cup / Mug", arabic: "كُوب", domain: "Household & Clothing", laws: [2, 6, 7] },
+  { id: "006", tier: 1, finnish: "puhua", meaning_en: "To speak / blow", arabic: "بَاحَ / بَخَّ", domain: "Body & Senses", laws: [1, 2, 4] },
+  { id: "017", tier: 1, finnish: "soittaa", meaning_en: "To play / sound", arabic: "صَوَّتَ", domain: "Music, Arts & Literature", laws: [3, 7] },
+  { id: "020", tier: 2, finnish: "elämä", meaning_en: "Life / Existence", arabic: "عَالَم", domain: "Society, Time & Concepts", laws: [1, 6] },
+  { id: "021", tier: 2, finnish: "sipuli", meaning_en: "Onion", arabic: "بَصَل", domain: "Food & Drink", laws: [2, 3, 5] },
+  { id: "029", tier: 2, finnish: "tippua", meaning_en: "To drip", arabic: "طَبْطَبَ", domain: "Nature & Space", laws: [3, 4, 7] },
+  { id: "051", tier: 2, finnish: "seppä", meaning_en: "Blacksmith", arabic: "سَبَّاك", domain: "Trade, Crafts & Professions", laws: [2, 7] },
+  { id: "085", tier: 3, finnish: "takki", meaning_en: "Coat / Jacket", arabic: "طَاقِيَّة", domain: "Household & Clothing", laws: [1, 3, 7] }
+];
+
+async function loadDatabase() {
+  const statusEl = document.getElementById('dbStatus');
+  try {
+    const response = await fetch('./Finnish_Arabic_Lexicon_v2_5_Database.json');
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    const data = await response.json();
+    entries = data.entries || data;
+    if (data.phonetic_laws && Array.isArray(data.phonetic_laws)) {
+      laws = data.phonetic_laws.map((l, idx) => ({
+        id: l.law_id || (idx + 1),
+        title_ar: `${l.law_id || (idx + 1)}. ${l.name_ar || l.name_en}`,
+        title_en: `${l.law_id || (idx + 1)}. ${l.name_en}`,
+        formula: l.formula || "",
+        desc_ar: l.description_ar || l.description_en || "",
+        desc_en: l.description_en || "",
+        examples: Array.isArray(l.examples) ? l.examples.join(" • ") : (l.examples || "")
+      }));
+    } else {
+      laws = defaultLaws;
+    }
+    statusEl.className = 'status-badge';
+    statusEl.textContent = currentLang === 'ar'
+      ? `✅ تم تحميل قاعدة البيانات الكاملة تلقائياً (${entries.length} مدخلاً)`
+      : `✅ Full Database Auto-Loaded (${entries.length} Entries)`;
+  } catch (err) {
+    entries = sampleEntries;
+    laws = defaultLaws;
+    statusEl.className = 'status-badge warn';
+    statusEl.textContent = currentLang === 'ar'
+      ? `⚠️ وضع المعاينة (${entries.length} مدخلاً) — ارفع ملف JSON لتفعيل الـ 250 مدخلاً تلقائياً`
+      : `⚠️ Preview Mode (${entries.length} entries) — Upload JSON file to load all 250 entries`;
+    document.getElementById('fallbackBox').classList.remove('hidden');
+  }
+  renderLaws();
+  renderLexicon();
+  nextQuestion();
+}
+
+document.getElementById('jsonFileInput').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(evt) {
+    try {
+      const data = JSON.parse(evt.target.result);
+      entries = data.entries || data;
+      document.getElementById('fallbackBox').classList.add('hidden');
+      const statusEl = document.getElementById('dbStatus');
+      statusEl.className = 'status-badge';
+      statusEl.textContent = currentLang === 'ar'
+        ? `✅ تم تحميل قاعدة البيانات الكاملة (${entries.length} مدخلاً)`
+        : `✅ Full Database Loaded (${entries.length} Entries)`;
+      renderLexicon();
+      nextQuestion();
+    } catch (err) {
+      alert('Invalid JSON file');
+    }
+  };
+  reader.readAsText(file);
+});
+
+function toggleLang() {
+  currentLang = currentLang === 'ar' ? 'en' : 'ar';
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+  document.getElementById('langBtn').textContent = currentLang === 'ar' ? 'English 🌐' : 'العربية 🌐';
+  document.getElementById('appTitle').textContent = currentLang === 'ar'
+    ? 'المعجم المقارن الصوتي والدلالي الفنلندي–العربي (v2.5)'
+    : 'Finnish–Arabic Comparative Phonetic & Semantic Lexicon (v2.5)';
+  document.getElementById('appSubtitle').textContent = currentLang === 'ar'
+    ? 'منصة تعليمية تفاعلية مدعومة بالتحميل التلقائي (250 مدخلاً) والنطق الصوتي المزدوج (TTS)'
+    : 'Interactive Learning Platform with Auto-Loaded 250 Entries & Dual Text-to-Speech (TTS)';
+  document.getElementById('ttsLabel').textContent = currentLang === 'ar'
+    ? '🔊 محرك النطق الصوتي المزدوج (fi-FI / ar-SA)'
+    : '🔊 Dual Text-to-Speech Engine (fi-FI / ar-SA)';
+  document.getElementById('rateLabel').textContent = currentLang === 'ar' ? 'السرعة:' : 'Speed:';
+  document.getElementById('testBtn').textContent = currentLang === 'ar' ? '🔔 اختبار الصوت' : '🔔 Test Audio';
+  document.getElementById('tabLaws').textContent = currentLang === 'ar' ? '1. مختبر القوانين السبعة' : '1. Seven Phonetic Laws Lab';
+  document.getElementById('tabLexicon').textContent = currentLang === 'ar' ? `2. المعجم الناطق (${entries.length} مدخلاً)` : `2. TTS Lexicon (${entries.length} Entries)`;
+  document.getElementById('tabQuiz').textContent = currentLang === 'ar' ? '3. تحدي الاستنتاج السمعي' : '3. Auditory Deduction Quiz';
+  document.getElementById('searchInput').placeholder = currentLang === 'ar'
+    ? 'ابحث بالكلمة الفنلندية أو العربية أو المعنى...'
+    : 'Search Finnish, Arabic, or English meaning...';
+  document.getElementById('nextQBtn').textContent = currentLang === 'ar' ? 'سؤال جديد ↻' : 'Next Question ↻';
+
+  const statusEl = document.getElementById('dbStatus');
+  if (!statusEl.classList.contains('warn')) {
+    statusEl.textContent = currentLang === 'ar'
+      ? `✅ تم تحميل قاعدة البيانات الكاملة تلقائياً (${entries.length} مدخلاً)`
+      : `✅ Full Database Auto-Loaded (${entries.length} Entries)`;
+  }
+  renderLaws();
+  renderLexicon();
+  nextQuestion();
+}
+
+function switchTab(tab) {
+  ['laws', 'lexicon', 'quiz'].forEach(t => {
+    document.getElementById('section-' + t).classList.toggle('hidden', t !== tab);
+    document.getElementById('tab' + t.charAt(0).toUpperCase() + t.slice(1)).classList.toggle('active', t === tab);
+  });
+}
+
+function speakText(text, lang) {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = lang;
+  u.rate = parseFloat(document.getElementById('rateSelect').value);
+  window.speechSynthesis.speak(u);
+}
+
+function speakDual(fi, ar) {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const rate = parseFloat(document.getElementById('rateSelect').value);
+  const u1 = new SpeechSynthesisUtterance(fi);
+  u1.lang = 'fi-FI';
+  u1.rate = rate;
+  const cleanAr = ar.split('/')[0].trim();
+  const u2 = new SpeechSynthesisUtterance(cleanAr);
+  u2.lang = 'ar-SA';
+  u2.rate = rate;
+  window.speechSynthesis.speak(u1);
+  window.speechSynthesis.speak(u2);
+}
+
+function testTTS() {
+  speakDual('kahvi', 'قَهْوَة');
+}
+
+function renderLaws() {
+  const container = document.getElementById('section-laws');
+  container.innerHTML = laws.map(l => `
+    <div class="card">
+      <strong style="color:var(--primary); font-size:1.08rem;">${currentLang === 'ar' ? l.title_ar : l.title_en}</strong>
+      <div class="formula-box">${l.formula}</div>
+      <p style="margin:6px 0; font-size:0.94rem;">${currentLang === 'ar' ? l.desc_ar : l.desc_en}</p>
+      <div style="font-size:0.85rem; color:var(--accent); font-weight:bold;">📌 ${l.examples}</div>
+    </div>
+  `).join('');
+}
+
+function renderLexicon() {
+  const q = document.getElementById('searchInput').value.toLowerCase().trim();
+  const tier = document.getElementById('tierFilter').value;
+  const law = document.getElementById('lawFilter').value;
+
+  const filtered = entries.filter(e => {
+    const matchTier = tier === 'ALL' || String(e.tier) === tier;
+    const entryLaws = Array.isArray(e.laws) ? e.laws.map(String) : [];
+    const matchLaw = law === 'ALL' || entryLaws.includes(law);
+    const matchQ = !q ||
+      (e.finnish && e.finnish.toLowerCase().includes(q)) ||
+      (e.arabic && e.arabic.includes(q)) ||
+      (e.meaning_en && e.meaning_en.toLowerCase().includes(q)) ||
+      (e.id && String(e.id).includes(q));
+    return matchTier && matchLaw && matchQ;
+  });
+
+  document.getElementById('countDisplay').textContent = currentLang === 'ar'
+    ? `النتائج المعروضة: ${filtered.length} من أصل ${entries.length} مدخلاً`
+    : `Showing ${filtered.length} of ${entries.length} entries`;
+
+  const grid = document.getElementById('lexiconGrid');
+  grid.innerHTML = filtered.map(e => {
+    const safeFi = (e.finnish || '').replace(/'/g, "\'");
+    const safeAr = (e.arabic || '').replace(/'/g, "\'");
+    const lawTags = Array.isArray(e.laws) && e.laws.length ? `Law #${e.laws.join(', #')}` : '';
+    return `
+      <div class="entry-card">
+        <div>
+          <div class="entry-top">
+            <span class="id-tag">#${e.id} • ${e.domain || ''}</span>
+            <span class="tier-badge t${e.tier}">Tier ${e.tier}</span>
+          </div>
+          <div class="words-row">
+            <span class="fi-word">${e.finnish}</span>
+            <span class="ar-word">${e.arabic}</span>
+          </div>
+          <div style="font-size:0.88rem; color:var(--muted); display:flex; justify-content:space-between;">
+            <span>${e.meaning_en || ''}</span>
+            <span style="color:var(--gold); font-weight:bold;">${lawTags}</span>
+          </div>
+        </div>
+        <div class="tts-actions">
+          <button class="btn-sm btn-dual" onclick="speakDual('${safeFi}', '${safeAr}')">🔁 ${currentLang === 'ar' ? 'نطق مزدوج' : 'Dual TTS'}</button>
+          <button class="btn-sm" onclick="speakText('${safeFi}', 'fi-FI')">🇫🇮 FI</button>
+          <button class="btn-sm" onclick="speakText('${safeAr.split('/')[0]}', 'ar-SA')">🇸🇦 AR</button>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function nextQuestion() {
+  if (entries.length < 4) return;
+  document.getElementById('quizFeedback').textContent = '';
+  const idx = Math.floor(Math.random() * entries.length);
+  currentAnswer = entries[idx];
+
+  const distractors = [];
+  while (distractors.length < 3) {
+    const r = entries[Math.floor(Math.random() * entries.length)];
+    if (r.id !== currentAnswer.id && !distractors.some(d => d.id === r.id)) {
+      distractors.push(r);
+    }
+  }
+  const options = [currentAnswer, ...distractors].sort(() => Math.random() - 0.5);
+
+  document.getElementById('quizPrompt').innerHTML = currentLang === 'ar'
+    ? `استنتج النظير الفنلندي للكلمة العربية: <strong style="color:var(--accent); font-size:1.3rem;">${currentAnswer.arabic}</strong> (${currentAnswer.meaning_en}) <button class="btn-sm" onclick="speakText('${currentAnswer.arabic.split('/')[0]}', 'ar-SA')">🔊 استمع</button>`
+    : `Deduce the Finnish counterpart for Arabic: <strong style="color:var(--accent); font-size:1.3rem;">${currentAnswer.arabic}</strong> (${currentAnswer.meaning_en}) <button class="btn-sm" onclick="speakText('${currentAnswer.arabic.split('/')[0]}', 'ar-SA')">🔊 Listen</button>`;
+
+  document.getElementById('quizOptions').innerHTML = options.map(opt => `
+    <button class="quiz-option" onclick="checkAnswer(this, '${opt.id}')">
+      ${opt.finnish} <span style="font-size:0.82rem; color:var(--muted); font-weight:normal;">(Tier ${opt.tier})</span>
+    </button>
+  `).join('');
+}
+
+function checkAnswer(btn, selectedId) {
+  const allBtns = document.querySelectorAll('.quiz-option');
+  allBtns.forEach(b => b.disabled = true);
+  quizTotal++;
+  if (selectedId === String(currentAnswer.id)) {
+    quizScore++;
+    btn.classList.add('correct');
+    document.getElementById('quizFeedback').style.color = '#166534';
+    document.getElementById('quizFeedback').textContent = currentLang === 'ar'
+      ? `✅ أحسنت! تطابق صوتي دقيق (${currentAnswer.finnish} ↔ ${currentAnswer.arabic})`
+      : `✅ Correct! Accurate alignment (${currentAnswer.finnish} ↔ ${currentAnswer.arabic})`;
+  } else {
+    btn.classList.add('wrong');
+    document.getElementById('quizFeedback').style.color = '#991b1b';
+    document.getElementById('quizFeedback').textContent = currentLang === 'ar'
+      ? `❌ الإجابة الصحيحة هي: ${currentAnswer.finnish}`
+      : `❌ The correct counterpart is: ${currentAnswer.finnish}`;
+  }
+  speakDual(currentAnswer.finnish, currentAnswer.arabic);
+  document.getElementById('quizScore').textContent = currentLang === 'ar'
+    ? `النتيجة: ${quizScore} / ${quizTotal}`
+    : `Score: ${quizScore} / ${quizTotal}`;
+}
+
+loadDatabase();
+</script>
+</body>
+</html>

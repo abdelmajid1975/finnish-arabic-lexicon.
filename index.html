@@ -1,340 +1,845 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>المعجم المقارن الفنلندي – العربي | الإصدار 5.0 (500 مدخل)</title>
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --primary: #0f4c81;
-      --primary-light: #e0f2fe;
-      --accent: #0284c7;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --badge-bg: #f1f5f9;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    header {
-      background: linear-gradient(135deg, #0f4c81 0%, #1e3a8a 100%);
-      color: #fff;
-      padding: 2rem 1rem;
-      text-align: center;
-      box-shadow: 0 4px 12px rgba(15, 76, 129, 0.15);
-    }
-    header h1 {
-      margin: 0 0 0.5rem;
-      font-size: 1.75rem;
-    }
-    header p {
-      margin: 0;
-      opacity: 0.92;
-      font-size: 0.98rem;
-    }
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 1.5rem 1rem 3rem;
-    }
-    .status-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      justify-content: space-between;
-      align-items: center;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 0.9rem 1.2rem;
-      margin-bottom: 1.25rem;
-    }
-    .stats {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--primary);
-    }
-    .pill {
-      background: var(--primary-light);
-      padding: 0.3rem 0.75rem;
-      border-radius: 999px;
-    }
-    .controls {
-      display: grid;
-      grid-template-columns: 1fr 220px 180px;
-      gap: 0.75rem;
-      margin-bottom: 1.5rem;
-    }
-    @media (max-width: 768px) {
-      .controls { grid-template-columns: 1fr; }
-    }
-    input, select {
-      width: 100%;
-      padding: 0.7rem 0.9rem;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      font-size: 0.95rem;
-      background: var(--card);
-      color: var(--text);
-    }
-    input:focus, select:focus {
-      outline: 2px solid var(--accent);
-      border-color: transparent;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 1rem;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.15rem;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-    }
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .entry-id {
-      font-weight: 700;
-      font-size: 0.85rem;
-      color: var(--primary);
-      background: var(--primary-light);
-      padding: 0.2rem 0.6rem;
-      border-radius: 8px;
-    }
-    .source-tag {
-      font-size: 0.78rem;
-      color: var(--muted);
-      background: var(--badge-bg);
-      padding: 0.2rem 0.55rem;
-      border-radius: 8px;
-    }
-    .words-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      border-bottom: 1px dashed var(--border);
-      padding-bottom: 0.5rem;
-      margin-top: 0.2rem;
-    }
-    .fi-word {
-      font-size: 1.3rem;
-      font-weight: 800;
-      color: #0f172a;
-      direction: ltr;
-    }
-    .ar-word {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--primary);
-    }
-    .meta-line {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-    .note {
-      font-size: 0.9rem;
-      color: #334155;
-      background: #f8fafc;
-      padding: 0.6rem 0.75rem;
-      border-radius: 8px;
-      border-right: 3px solid var(--accent);
-    }
-    .loader, .error-box {
-      text-align: center;
-      padding: 2rem;
-      background: var(--card);
-      border-radius: 12px;
-      border: 1px solid var(--border);
-    }
-    .error-box {
-      border-color: #fecaca;
-      background: #fef2f2;
-      color: #991b1b;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المعجم المقارن الصوتي والدلالي الفنلندي–العربي (v5.0)</title>
+<style>
+  :root {
+    --primary: #0f3d5e;
+    --primary-light: #1a5b8a;
+    --accent: #0d9488;
+    --accent-bg: #f0fdfa;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; }
+  body { background: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 40px; }
+  
+  /* Header */
+  header {
+    background: linear-gradient(160deg, #0b2e46 0%, #154c73 100%);
+    color: #fff;
+    padding: 20px 18px 28px;
+    border-bottom-left-radius: 26px;
+    border-bottom-right-radius: 26px;
+    box-shadow: 0 6px 20px rgba(15, 61, 94, 0.2);
+  }
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 820px;
+    margin: 0 auto 14px;
+  }
+  .lang-btn {
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.28);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .lang-btn:hover { background: rgba(255,255,255,0.25); }
+  .badge-ver {
+    background: rgba(13, 148, 136, 0.35);
+    border: 1px solid rgba(45, 212, 191, 0.5);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+  .hero { text-align: center; max-width: 720px; margin: 0 auto; }
+  .hero h1 { font-size: 1.55rem; font-weight: 800; margin-bottom: 8px; line-height: 1.35; }
+  .hero p { font-size: 0.92rem; color: #cbd5e1; }
+
+  .container { max-width: 820px; margin: 0 auto; padding: 0 14px; }
+
+  /* TTS Engine Box */
+  .tts-box {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 16px;
+    margin-top: -16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    border: 1px solid var(--border);
+    text-align: center;
+  }
+  .tts-title { font-weight: 800; font-size: 1rem; color: var(--primary); margin-bottom: 8px; }
+  .status-pill {
+    display: inline-block;
+    background: #dcfce7;
+    color: #166534;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .tts-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .speed-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+  .speed-wrap select {
+    border: none;
+    background: transparent;
+    font-weight: 700;
+    color: var(--primary);
+    outline: none;
+    cursor: pointer;
+  }
+  .test-tts-btn {
+    background: #fef9c3;
+    color: #854d0e;
+    border: 1px solid #fde047;
+    padding: 7px 14px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .test-tts-btn:hover { background: #fef08a; }
+
+  /* Navigation Tabs */
+  .nav-tabs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 18px 0;
+  }
+  @media (min-width: 640px) {
+    .nav-tabs { flex-direction: row; }
+  }
+  .tab-btn {
+    flex: 1;
+    background: var(--card);
+    color: var(--primary);
+    border: 1.5px solid var(--border);
+    padding: 13px 14px;
+    border-radius: 14px;
+    font-size: 0.96rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .tab-btn.active {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(15, 61, 94, 0.25);
+  }
+
+  .section-panel { display: none; }
+  .section-panel.active { display: block; }
+
+  /* Laws Lab */
+  .law-card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 18px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  }
+  .law-card h3 { color: var(--primary); font-size: 1.08rem; margin-bottom: 10px; text-align: center; }
+  .formula-box {
+    background: #f8fafc;
+    border: 1.5px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 10px 14px;
+    text-align: center;
+    font-weight: 800;
+    color: #0f172a;
+    direction: ltr;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+  }
+  .law-card p { font-size: 0.92rem; color: #334155; text-align: center; margin-bottom: 10px; }
+  .law-examples {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .ex-chip {
+    background: var(--accent-bg);
+    color: #0f766e;
+    border: 1px solid #99f6e4;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .ex-chip:hover { background: #ccfbf1; }
+
+  /* Lexicon Filters */
+  .filter-card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 14px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+  }
+  .stats-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .pill-group { display: flex; gap: 6px; flex-wrap: wrap; }
+  .mini-pill {
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+  }
+  .search-input, .select-filter {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    background: #f8fafc;
+    color: var(--text);
+    outline: none;
+  }
+  .search-input:focus, .select-filter:focus { border-color: var(--primary); background: #fff; }
+  .filter-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 600px) { .filter-grid { grid-template-columns: 1fr 1fr; } }
+
+  /* Entry Cards */
+  .entry-card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .entry-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 8px;
+  }
+  .id-tag {
+    background: #e0f2fe;
+    color: var(--primary);
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    direction: ltr;
+  }
+  .cat-tag {
+    background: #f1f5f9;
+    color: var(--muted);
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+  .words-compare {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #f8fafc;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 10px;
+  }
+  .word-side { flex: 1; }
+  .word-side.fi { text-align: left; direction: ltr; }
+  .word-side.ar { text-align: right; direction: rtl; }
+  .word-main { font-size: 1.25rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 6px; }
+  .word-side.ar .word-main { color: var(--primary); }
+  .speak-btn {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .speak-btn.fi-btn { background: #dbeafe; color: #1e40af; }
+  .speak-btn.fi-btn:hover { background: #bfdbfe; }
+  .speak-btn.ar-btn { background: #ccfbf1; color: #115e59; }
+  .speak-btn.ar-btn:hover { background: #99f6e4; }
+  .dual-btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 1rem;
+    cursor: pointer;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(15, 61, 94, 0.25);
+  }
+  .dual-btn:hover { background: var(--primary-light); transform: scale(1.05); }
+  .entry-meta { font-size: 0.88rem; color: #475569; border-top: 1px dashed #e2e8f0; padding-top: 8px; }
+  .entry-meta strong { color: #0f172a; }
+
+  .load-more-btn {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+
+  /* Quiz Section */
+  .quiz-card {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    text-align: center;
+  }
+  .quiz-score {
+    display: inline-block;
+    background: #fef3c7;
+    color: #92400e;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 0.88rem;
+    margin-bottom: 14px;
+  }
+  .quiz-audio-btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 14px;
+    font-size: 1.05rem;
+    font-weight: 800;
+    cursor: pointer;
+    margin: 10px 0 16px;
+    box-shadow: 0 4px 14px rgba(15, 61, 94, 0.25);
+  }
+  .quiz-options {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  @media (min-width: 550px) { .quiz-options { grid-template-columns: 1fr 1fr; } }
+  .quiz-opt {
+    background: #f8fafc;
+    border: 2px solid var(--border);
+    padding: 13px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--text);
+  }
+  .quiz-opt.correct { background: #dcfce7; border-color: #22c55e; color: #166534; }
+  .quiz-opt.wrong { background: #fee2e2; border-color: #ef4444; color: #991b1b; }
+  .quiz-feedback { margin-top: 14px; font-weight: 700; font-size: 0.95rem; min-height: 26px; }
+  .next-q-btn {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+</style>
 </head>
 <body>
-  <header>
-    <h1>المعجم المقارن الفنلندي – العربي (الإصدار 5.0)</h1>
-    <p>منظومة الدمج المزدوج التلقائي: القاعدة الأساسية (#001–#250) + التوسعة المعجمية (#251–#500)</p>
-  </header>
 
-  <main class="container">
-    <div class="status-bar">
-      <div class="stats" id="statsBar">
-        <span class="pill" id="totalCount">جاري تحميل القاعدتين...</span>
-        <span class="pill" id="baseCount">الأساسية: —</span>
-        <span class="pill" id="expCount">التوسعة: —</span>
+<header>
+  <div class="top-bar">
+    <button class="lang-btn" onclick="toggleLang()" id="langBtn">🌐 English</button>
+    <span class="badge-ver">v5.0 • 500 Entries</span>
+  </div>
+  <div class="hero">
+    <h1 id="heroTitle">المعجم المقارن الصوتي والدلالي الفنلندي–العربي (v5.0)</h1>
+    <p id="heroSub">منصة تعليمية تفاعلية مدعومة بالدمج التلقائي (500 مدخلاً) والنطق الصوتي المزدوج (TTS)</p>
+  </div>
+</header>
+
+<div class="container">
+  <!-- TTS Engine -->
+  <div class="tts-box">
+    <div class="tts-title" id="ttsTitle">🔊 محرك النطق الصوتي المزدوج (fi-FI / ar-SA)</div>
+    <div class="status-pill" id="dbStatus">⏳ جاري تحميل ودمج قاعدتي البيانات...</div>
+    <div class="tts-controls">
+      <div class="speed-wrap">
+        <span id="speedLabel">السرعة:</span>
+        <select id="speechRate">
+          <option value="0.7">0.7x</option>
+          <option value="0.9" selected>0.9x</option>
+          <option value="1.0">1.0x</option>
+          <option value="1.15">1.15x</option>
+        </select>
       </div>
-      <div id="visibleCount" style="font-size: 0.9rem; color: var(--muted);">—</div>
+      <button class="test-tts-btn" onclick="testDualVoice()" id="testVoiceBtn">🔔 اختبار الصوت المزدوج</button>
+    </div>
+  </div>
+
+  <!-- Navigation Tabs -->
+  <div class="nav-tabs">
+    <button class="tab-btn active" onclick="switchTab('laws', this)" id="tabLaws">1. مختبر القوانين السبعة</button>
+    <button class="tab-btn" onclick="switchTab('lexicon', this)" id="tabLexicon">2. المعجم الناطق (500 مدخلاً)</button>
+    <button class="tab-btn" onclick="switchTab('quiz', this)" id="tabQuiz">3. تحدي الاستنتاج السمعي</button>
+  </div>
+
+  <!-- Section 1: Laws Lab -->
+  <div id="panel-laws" class="section-panel active">
+    <div class="law-card">
+      <h3 id="law1Title">1. قانون اختزال الأصوات الحلقية والطبقية</h3>
+      <div class="formula-box">(H / Ø) ↔ (ح / ع) | (K) ↔ (ق / خ / غ)</div>
+      <p id="law1Desc">تفتقر اللغة الفنلندية إلى مخارج الحلق وأقصى اللسان، فتُسقط هذه الأصوات العربية على أقرب مخرج متاح وهو K أو H أو الفتحة الممالة.</p>
+      <div class="law-examples">
+        <span class="ex-chip" onclick="speakPair('kahvi', 'قهوة')">🔊 kahvi ↔ قهوة</span>
+        <span class="ex-chip" onclick="speakPair('kylmä', 'كَلْم / بَرْد')">🔊 kylmä ↔ كَلْم</span>
+        <span class="ex-chip" onclick="speakPair('kala', 'قَلْي / سَمَك')">🔊 kala ↔ قَلْي</span>
+      </div>
     </div>
 
-    <div class="controls">
-      <input type="search" id="searchInput" placeholder="ابحث بالكلمة الفنلندية، المقابل العربي، الجذر، أو رقم المدخل (#461)..." />
-      <select id="categoryFilter">
-        <option value="ALL">جميع الحقول الدلالية</option>
-      </select>
-      <select id="batchFilter">
-        <option value="ALL">كل المداخل (1 – 500)</option>
-        <option value="BASE">القاعدة الأولى (#001 – #250)</option>
-        <option value="EXP">ملف التوسعة (#251 – #500)</option>
-      </select>
+    <div class="law-card">
+      <h3 id="law2Title">2. قانون تفكيك الإطباق والتفخيم</h3>
+      <div class="formula-box">(T) ↔ (ط / ت) | (S) ↔ (ص / س) | (K) ↔ (ق / ك)</div>
+      <p id="law2Desc">تتحول الأصوات العربية المفخمة والمطبقة (ص، ض، ط، ظ، ق) إلى نظائرها المرققة في الفنلندية مع الحفاظ على هيكل الجذر الصامت.</p>
+      <div class="law-examples">
+        <span class="ex-chip" onclick="speakPair('sokeri', 'سُكَّر')">🔊 sokeri ↔ سُكَّر</span>
+        <span class="ex-chip" onclick="speakPair('tuli', 'ضَوْء / نار')">🔊 tuli ↔ نار</span>
+      </div>
     </div>
 
-    <div id="contentArea" class="loader">جاري جلب ودمج ملفات البيانات في آنٍ واحد...</div>
-  </main>
+    <div class="law-card">
+      <h3 id="law3Title">3. قانون تعويض الصوامت المفقودة بالمدّ أو التضعيف</h3>
+      <div class="formula-box">(CVC) → (CVVC) / (CVCC)</div>
+      <p id="law3Desc">عندما يسقط حرف حلقي أو علة من الجذر العربي الثلاثي، تعوّضه الفنلندية بإطالة الصائت (aa, ee, uu) أو تضعيف الصامت المجاور.</p>
+      <div class="law-examples">
+        <span class="ex-chip" onclick="speakPair('maa', 'ماء / أرض')">🔊 maa ↔ ماء / أرض</span>
+        <span class="ex-chip" onclick="speakPair('puu', 'بُؤبُؤ / شجرة')">🔊 puu ↔ شجرة</span>
+      </div>
+    </div>
 
-  <script>
-    const BASE_FILE = "Finnish_Arabic_Lexicon_v2_5_Database.json";
-    const EXPANSION_FILE = "Finnish_Arabic_Lexicon_v5_0_Expansion_251_500.json";
+    <div class="law-card">
+      <h3 id="law4Title">4. قانون التناوب بين الذلاقة والصفير</h3>
+      <div class="formula-box">(L / R / N) ↔ (ل / ر / ن) | (S / H) ↔ (ش / ث / ذ)</div>
+      <p id="law4Desc">تحتفظ الحروف الذلقية والأنفية باستقرار عالٍ بين اللغتين، بينما تتحول الأصوات بين الأسنانية واللثوية (ث، ذ، ش) إلى S أو H.</p>
+      <div class="law-examples">
+        <span class="ex-chip" onclick="speakPair('nimi', 'نَمّ / اسم')">🔊 nimi ↔ اسم</span>
+        <span class="ex-chip" onclick="speakPair('sarvi', 'ثَوْر / قَرْن')">🔊 sarvi ↔ قَرْن</span>
+      </div>
+    </div>
 
-    let allEntries = [];
+    <div class="law-card">
+      <h3 id="law5Title">5. قانون إشباع أواخر الكلمات بالصوائت</h3>
+      <div class="formula-box">(CVC#) → (CVC + a / ä / i / o / u)</div>
+      <p id="law5Desc">تميل البنية المقطعية الفنلندية إلى إنهاء الأسماء بصائت مفتوح أو مكسور لتسهيل الإلصاق الإعرابي دون تغيير الجذر الأصلي.</p>
+      <div class="law-examples">
+        <span class="ex-chip" onclick="speakPair('katu', 'قَطْع / شارع')">🔊 katu ↔ شارع</span>
+        <span class="ex-chip" onclick="speakPair('käsi', 'كَفّ / يَد')">🔊 käsi ↔ يَد</span>
+      </div>
+    </div>
 
-    function normalizeEntries(raw, batchLabel, offsetStart) {
-      const list = Array.isArray(raw) ? raw : (raw.entries || raw.data || raw.lexicon || []);
-      return list.map((item, idx) => {
-        const num = item.number || (offsetStart + idx);
-        const id = item.id || `#${String(num).padStart(3, "0")}`;
-        return {
-          id,
-          number: num,
-          finnish: item.finnish || item.word || item.term || "",
-          arabic_cognate: item.arabic_cognate || item.arabic || item.cognate || "",
-          arabic_root: item.arabic_root || item.root || "—",
-          meaning_ar: item.meaning_ar || item.meaning || item.definition || "",
-          linguistic_note: item.linguistic_note || item.note || item.analysis || "",
-          category: item.category || item.domain || "عام",
-          batch: batchLabel
-        };
-      });
+    <div class="law-card">
+      <h3 id="law6Title">6. قانون التطور الدلالي المتجاور (المجاز المرسل)</h3>
+      <div class="formula-box">الأثر ↔ السبب | العضو ↔ الوظيفة | المادة ↔ الأداة</div>
+      <p id="law6Desc">ينتقل المعنى بين العربية والفنلندية عبر علاقة سببية أو مكانية مباشرة؛ مثل انتقال لفظ (كَلْم: الجرح والشدة) إلى معنى البرد القارس (kylmä).</p>
+      <div class="law-examples">
+        <span class="ex-chip" onclick="speakPair('kylmä', 'كَلْم / بارد')">🔊 kylmä ↔ كَلْم</span>
+        <span class="ex-chip" onclick="speakPair('silmä', 'سَلَم / عَيْن')">🔊 silmä ↔ عَيْن</span>
+      </div>
+    </div>
+
+    <div class="law-card">
+      <h3 id="law7Title">7. قانون التوافق الصوتي والمقاطع المغلقة</h3>
+      <div class="formula-box">Back (a, o, u) vs Front (ä, ö, y)</div>
+      <p id="law7Desc">تخضع الكلمة لانسجام صائتي داخلي يحدد طبيعة الحركات المرافقة للجذر الصامت تبعاً لتفخيم أو ترقيق الجذر العربي.</p>
+      <div class="law-examples">
+        <span class="ex-chip" onclick="speakPair('valo', 'فَلَق / نور')">🔊 valo ↔ فَلَق</span>
+        <span class="ex-chip" onclick="speakPair('yö', 'أَوَى / لَيْل')">🔊 yö ↔ لَيْل</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 2: Lexicon -->
+  <div id="panel-lexicon" class="section-panel">
+    <div class="filter-card">
+      <div class="stats-row">
+        <span id="shownCount">المعروض: 0 من 500</span>
+        <div class="pill-group">
+          <span class="mini-pill" id="baseCountPill">الأساسية: 0</span>
+          <span class="mini-pill" id="expCountPill">التوسعة: 0</span>
+        </div>
+      </div>
+      <input type="text" id="searchInput" class="search-input" placeholder="ابحث بالكلمة الفنلندية، المقابل العربي، الجذر، أو رقم المدخل..." oninput="applyFilters()">
+      <div class="filter-grid">
+        <select id="categoryFilter" class="select-filter" onchange="applyFilters()">
+          <option value="ALL">جميع الحقول الدلالية</option>
+        </select>
+        <select id="batchFilter" class="select-filter" onchange="applyFilters()">
+          <option value="ALL">كل المداخل (#001 – #500)</option>
+          <option value="BASE">القاعدة الأساسية (#001 – #250)</option>
+          <option value="EXP">ملف التوسعة (#251 – #500)</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="entriesList"></div>
+    <button id="loadMoreBtn" class="load-more-btn" style="display:none;" onclick="loadMore()">عرض المزيد من المداخل (+40)</button>
+  </div>
+
+  <!-- Section 3: Audio Quiz -->
+  <div id="panel-quiz" class="section-panel">
+    <div class="quiz-card">
+      <div class="quiz-score" id="quizScore">النتيجة: 0 / 0</div>
+      <h3 id="quizPrompt" style="color:var(--primary); margin-bottom:6px;">استمع إلى الكلمة الفنلندية واختر مقابلها العربي الصحيح:</h3>
+      <p id="quizHint" style="font-size:0.86rem; color:var(--muted);">اعتمد على التطابق الصوتي والقوانين السبعة للاستنتاج</p>
+      <button class="quiz-audio-btn" onclick="playCurrentQuizWord()" id="playQuizBtn">🔊 استمع للكلمة الفنلندية</button>
+      <div class="quiz-options" id="quizOptions"></div>
+      <div class="quiz-feedback" id="quizFeedback"></div>
+      <button class="next-q-btn" onclick="nextQuestion()" id="nextQBtn" style="display:none;">السؤال التالي ⬅️</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let allEntries = [];
+let filteredEntries = [];
+let visibleLimit = 40;
+let currentLang = 'ar';
+let quizCurrent = null;
+let quizScore = 0;
+let quizTotal = 0;
+let quizAnswered = false;
+
+const categoryMap = {
+  "Food & Drink": "الطعام والشراب",
+  "Nature & Animals": "الطبيعة والحيوان",
+  "Human Body & Health": "جسم الإنسان والصحة",
+  "Family & Society": "الأسرة والمجتمع",
+  "Home & Tools": "المنزل والأدوات",
+  "Time & Weather": "الزمن والطقس",
+  "Actions & Motion": "الأفعال والحركة",
+  "Qualities & Colors": "الصفات والألوان",
+  "Mind & Emotion": "العقل والمشاعر",
+  "Mental & Psychological States": "العقل والمشاعر"
+};
+
+function cleanFinnishWord(raw, idNum) {
+  if (!raw) return "";
+  let w = String(raw).trim();
+  // Remove trailing _309 or _001 style suffixes
+  w = w.replace(/_\d+$/, "");
+  return w;
+}
+
+function normalizeEntry(item, fallbackIndex, sourceBatch) {
+  let rawId = item.id || item.entry_id || item.number || fallbackIndex;
+  let numId = parseInt(String(rawId).replace(/\D/g, ""), 10) || fallbackIndex;
+  let formattedId = "#" + String(numId).padStart(3, "0");
+
+  let fi = cleanFinnishWord(item.finnish || item.fi || item.word || item.term || "", numId);
+  let ar = (item.arabic || item.ar || item.meaning || item.arabic_equivalent || "").trim();
+  let root = (item.root || item.arabic_root || item.trilateral_root || "").trim();
+  let note = (item.note || item.notes || item.phonetic_note || item.semantic_note || item.explanation || "").trim();
+  let rawCat = (item.category || item.domain || item.semantic_field || "عام").trim();
+  let normCat = categoryMap[rawCat] || rawCat;
+
+  return {
+    numId,
+    formattedId,
+    fi,
+    ar,
+    root,
+    note,
+    category: normCat,
+    batch: numId <= 250 ? "BASE" : "EXP"
+  };
+}
+
+function extractArray(data) {
+  if (Array.isArray(data)) return data;
+  if (data && Array.isArray(data.entries)) return data.entries;
+  if (data && Array.isArray(data.lexicon)) return data.lexicon;
+  if (data && Array.isArray(data.data)) return data.data;
+  if (data && typeof data === "object") {
+    for (let k of Object.keys(data)) {
+      if (Array.isArray(data[k])) return data[k];
     }
+  }
+  return [];
+}
 
-    async function loadLexiconDatabases() {
-      const contentArea = document.getElementById("contentArea");
-      try {
-        const [baseRes, expRes] = await Promise.all([
-          fetch(BASE_FILE).then(r => {
-            if (!r.ok) throw new Error(`تعذر تحميل ${BASE_FILE}`);
-            return r.json();
-          }),
-          fetch(EXPANSION_FILE).then(r => {
-            if (!r.ok) throw new Error(`تعذر تحميل ${EXPANSION_FILE}`);
-            return r.json();
-          })
-        ]);
+async function initDatabase() {
+  const statusEl = document.getElementById("dbStatus");
+  try {
+    const [res1, res2] = await Promise.all([
+      fetch("Finnish_Arabic_Lexicon_v2_5_Database.json").then(r => r.ok ? r.json() : []),
+      fetch("Finnish_Arabic_Lexicon_v5_0_Expansion_251_500.json").then(r => r.ok ? r.json() : [])
+    ]);
 
-        const baseEntries = normalizeEntries(baseRes, "BASE", 1);
-        const expEntries = normalizeEntries(expRes, "EXP", 251);
+    const arr1 = extractArray(res1).map((item, idx) => normalizeEntry(item, idx + 1, "BASE"));
+    const arr2 = extractArray(res2).map((item, idx) => normalizeEntry(item, 251 + idx, "EXP"));
 
-        allEntries = [...baseEntries, ...expEntries];
+    allEntries = [...arr1, ...arr2].sort((a, b) => a.numId - b.numId);
 
-        document.getElementById("totalCount").textContent = `الإجمالي المدمج: ${allEntries.length} مدخل`;
-        document.getElementById("baseCount").textContent = `القاعدة الأولى: ${baseEntries.length}`;
-        document.getElementById("expCount").textContent = `التوسعة: ${expEntries.length}`;
+    document.getElementById("baseCountPill").textContent = `الأساسية: ${arr1.length}`;
+    document.getElementById("expCountPill").textContent = `التوسعة: ${arr2.length}`;
+    document.getElementById("tabLexicon").textContent = `2. المعجم الناطق (${allEntries.length} مدخلاً)`;
 
-        populateCategories(allEntries);
-        renderEntries();
-      } catch (err) {
-        contentArea.className = "error-box";
-        contentArea.innerHTML = `
-          <strong>تنبيه أثناء تحميل الملفات:</strong><br/>
-          ${err.message}<br/><br/>
-          تأكد من وجود الملفين <code>${BASE_FILE}</code> و <code>${EXPANSION_FILE}</code> في نفس مجلد <code>index.html</code> على GitHub Pages أو الخادم المحلي.
-        `;
-      }
+    statusEl.textContent = `✅ تم تحميل ودمج قاعدة البيانات الكاملة (${allEntries.length} مدخلاً)`;
+
+    populateCategories();
+    applyFilters();
+    if (allEntries.length >= 4) nextQuestion();
+  } catch (err) {
+    statusEl.style.background = "#fee2e2";
+    statusEl.style.color = "#991b1b";
+    statusEl.textContent = "⚠️ تعذر تحميل ملفات JSON. تأكد من وجودهما في نفس مجلد المستودع.";
+    console.error(err);
+  }
+}
+
+function populateCategories() {
+  const sel = document.getElementById("categoryFilter");
+  const cats = [...new Set(allEntries.map(e => e.category).filter(Boolean))];
+  cats.forEach(c => {
+    const opt = document.createElement("option");
+    opt.value = c;
+    opt.textContent = c;
+    sel.appendChild(opt);
+  });
+}
+
+function applyFilters() {
+  const q = document.getElementById("searchInput").value.trim().toLowerCase();
+  const cat = document.getElementById("categoryFilter").value;
+  const batch = document.getElementById("batchFilter").value;
+
+  filteredEntries = allEntries.filter(e => {
+    if (cat !== "ALL" && e.category !== cat) return false;
+    if (batch !== "ALL" && e.batch !== batch) return false;
+    if (q) {
+      const hay = `${e.formattedId} ${e.numId} ${e.fi} ${e.ar} ${e.root} ${e.note}`.toLowerCase();
+      if (!hay.includes(q)) return false;
     }
+    return true;
+  });
 
-    function populateCategories(entries) {
-      const select = document.getElementById("categoryFilter");
-      const cats = Array.from(new Set(entries.map(e => e.category).filter(Boolean)));
-      cats.forEach(cat => {
-        const opt = document.createElement("option");
-        opt.value = cat;
-        opt.textContent = cat;
-        select.appendChild(opt);
-      });
-    }
+  visibleLimit = 40;
+  renderEntries();
+}
 
-    function renderEntries() {
-      const contentArea = document.getElementById("contentArea");
-      const query = document.getElementById("searchInput").value.trim().toLowerCase();
-      const cat = document.getElementById("categoryFilter").value;
-      const batch = document.getElementById("batchFilter").value;
+function renderEntries() {
+  const list = document.getElementById("entriesList");
+  const countEl = document.getElementById("shownCount");
+  const moreBtn = document.getElementById("loadMoreBtn");
 
-      const filtered = allEntries.filter(item => {
-        if (cat !== "ALL" && item.category !== cat) return false;
-        if (batch !== "ALL" && item.batch !== batch) return false;
-        if (!query) return true;
-        const haystack = [
-          item.id,
-          item.finnish,
-          item.arabic_cognate,
-          item.arabic_root,
-          item.meaning_ar,
-          item.linguistic_note,
-          item.category
-        ].join(" ").toLowerCase();
-        return haystack.includes(query);
-      });
+  const slice = filteredEntries.slice(0, visibleLimit);
+  countEl.textContent = `المعروض: ${filteredEntries.length} من ${allEntries.length}`;
 
-      document.getElementById("visibleCount").textContent = `المعروض: ${filtered.length} من ${allEntries.length}`;
+  if (slice.length === 0) {
+    list.innerHTML = `<div class="entry-card" style="text-align:center; color:var(--muted);">لا توجد نتائج مطابقة لعبارة البحث الحالية.</div>`;
+    moreBtn.style.display = "none";
+    return;
+  }
 
-      if (filtered.length === 0) {
-        contentArea.className = "loader";
-        contentArea.textContent = "لا توجد نتائج مطابقة لعبارة البحث الحالية.";
-        return;
-      }
-
-      contentArea.className = "grid";
-      contentArea.innerHTML = filtered.map(item => `
-        <article class="card">
-          <div class="card-top">
-            <span class="entry-id">${item.id}</span>
-            <span class="source-tag">${item.batch === "BASE" ? "القاعدة 1–250" : "التوسعة 251–500"} • ${item.category}</span>
+  list.innerHTML = slice.map(e => {
+    const safeFi = e.fi.replace(/'/g, "\\'");
+    const safeAr = e.ar.replace(/'/g, "\\'");
+    const batchLabel = e.batch === "BASE" ? "القاعدة 1–250" : "التوسعة 251–500";
+    return `
+      <div class="entry-card">
+        <div class="entry-top">
+          <span class="id-tag">${e.formattedId}</span>
+          <span class="cat-tag">${batchLabel} • ${e.category}</span>
+        </div>
+        <div class="words-compare">
+          <div class="word-side ar">
+            <span class="word-main">${e.ar}</span>
+            <button class="speak-btn ar-btn" onclick="speakText('${safeAr}', 'ar-SA')">🔊 نطق عربي</button>
           </div>
-          <div class="words-row">
-            <span class="fi-word">${escapeHtml(item.finnish)}</span>
-            <span class="ar-word">${escapeHtml(item.arabic_cognate)}</span>
+          <button class="dual-btn" title="نطق مقارن مزدوج" onclick="speakPair('${safeFi}', '${safeAr}')">⇄</button>
+          <div class="word-side fi">
+            <span class="word-main">${e.fi}</span>
+            <button class="speak-btn fi-btn" onclick="speakText('${safeFi}', 'fi-FI')">🔊 Suomi</button>
           </div>
-          <div class="meta-line"><strong>الجذر العربي:</strong> ${escapeHtml(item.arabic_root)} | <strong>المعنى:</strong> ${escapeHtml(item.meaning_ar)}</div>
-          ${item.linguistic_note ? `<div class="note">${escapeHtml(item.linguistic_note)}</div>` : ""}
-        </article>
-      `).join("");
-    }
+        </div>
+        <div class="entry-meta">
+          ${e.root ? `<strong>الجذر العربي:</strong> ${e.root} ` : ""}
+          ${e.note ? `${e.root ? "| " : ""}<strong>التحليل:</strong> ${e.note}` : (!e.root ? "<strong>المجال:</strong> " + e.category : "")}
+        </div>
+      </div>
+    `;
+  }).join("");
 
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
+  moreBtn.style.display = visibleLimit < filteredEntries.length ? "block" : "none";
+}
 
-    document.getElementById("searchInput").addEventListener("input", renderEntries);
-    document.getElementById("categoryFilter").addEventListener("change", renderEntries);
-    document.getElementById("batchFilter").addEventListener("change", renderEntries);
+function loadMore() {
+  visibleLimit += 40;
+  renderEntries();
+}
 
-    loadLexiconDatabases();
-  </script>
+/* TTS Functions */
+function speakText(text, lang, callback) {
+  if (!("speechSynthesis" in window)) {
+    alert("متصفحك لا يدعم النطق الصوتي المباشر.");
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const clean = text.split("/")[0].trim();
+  const utter = new SpeechSynthesisUtterance(clean);
+  utter.lang = lang;
+  utter.rate = parseFloat(document.getElementById("speechRate").value) || 0.9;
+  if (callback) utter.onend = callback;
+  window.speechSynthesis.speak(utter);
+}
+
+function speakPair(fiWord, arWord) {
+  speakText(fiWord, "fi-FI", () => {
+    setTimeout(() => {
+      speakText(arWord, "ar-SA");
+    }, 280);
+  });
+}
+
+function testDualVoice() {
+  speakPair("kahvi", "قهوة");
+}
+
+/* Tabs */
+function switchTab(tabName, btn) {
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+  document.querySelectorAll(".section-panel").forEach(p => p.classList.remove("active"));
+  btn.classList.add("active");
+  document.getElementById("panel-" + tabName).classList.add("active");
+}
+
+/* Quiz Logic */
+function nextQuestion() {
+  if (allEntries.length < 4) return;
+  quizAnswered = false;
+  document.getElementById("quizFeedback").textContent = "";
+  document.getElementById("nextQBtn").style.display = "none";
+
+  const correctIdx = Math.floor(Math.random() * allEntries.length);
+  quizCurrent = allEntries[correctIdx];
+
+  const options = [quizCurrent];
+  while (options.length < 4) {
+    const r = allEntries[Math.floor(Math.random() * allEntries.length)];
+    if (!options.some(o => o.numId === r.numId)) options.push(r);
+  }
+  options.sort(() => Math.random() - 0.5);
+
+  const optsEl = document.getElementById("quizOptions");
+  optsEl.innerHTML = options.map(opt => `
+    <button class="quiz-opt" onclick="checkQuizAnswer(this, ${opt.numId})">${opt.ar}</button>
+  `).join("");
+
+  playCurrentQuizWord();
+}
+
+function playCurrentQuizWord() {
+  if (quizCurrent) speakText(quizCurrent.fi, "fi-FI");
+}
+
+function checkQuizAnswer(btn, chosenId) {
+  if (quizAnswered) return;
+  quizAnswered = true;
+  quizTotal++;
+
+  const fb = document.getElementById("quizFeedback");
+  if (chosenId === quizCurrent.numId) {
+    quizScore++;
+    btn.classList.add("correct");
+    fb.style.color = "#166534";
+    fb.textContent = `✅ أحسنت! الكلمة هي "${quizCurrent.fi}" (${quizCurrent.formattedId}) وتعني: ${quizCurrent.ar}`;
+  } else {
+    btn.classList.add("wrong");
+    fb.style.color = "#991b1b";
+    fb.textContent = `❌ إجابة غير صحيحة. الكلمة المسموعة هي "${quizCurrent.fi}" (${quizCurrent.formattedId}) ومقابلها: ${quizCurrent.ar}`;
+  }
+
+  document.getElementById("quizScore").textContent = `النتيجة: ${quizScore} / ${quizTotal}`;
+  document.getElementById("nextQBtn").style.display = "inline-block";
+}
+
+/* Language Toggle */
+function toggleLang() {
+  currentLang = currentLang === 'ar' ? 'en' : 'ar';
+  const isEn = currentLang === 'en';
+  document.documentElement.dir = isEn ? 'ltr' : 'rtl';
+  document.documentElement.lang = isEn ? 'en' : 'ar';
+  document.getElementById("langBtn").textContent = isEn ? "🌐 العربية" : "🌐 English";
+  document.getElementById("heroTitle").textContent = isEn
+    ? "Finnish–Arabic Comparative Phonetic & Semantic Lexicon (v5.0)"
+    : "المعجم المقارن الصوتي والدلالي الفنلندي–العربي (v5.0)";
+  document.getElementById("heroSub").textContent = isEn
+    ? "Interactive Platform with Auto-Merge (500 Entries) & Dual TTS (fi-FI / ar-SA)"
+    : "منصة تعليمية تفاعلية مدعومة بالدمج التلقائي (500 مدخلاً) والنطق الصوتي المزدوج (TTS)";
+  document.getElementById("ttsTitle").textContent = isEn
+    ? "🔊 Dual Text-to-Speech Engine (fi-FI / ar-SA)"
+    : "🔊 محرك النطق الصوتي المزدوج (fi-FI / ar-SA)";
+  document.getElementById("speedLabel").textContent = isEn ? "Speed:" : "السرعة:";
+  document.getElementById("testVoiceBtn").textContent = isEn ? "🔔 Test Dual Voice" : "🔔 اختبار الصوت المزدوج";
+  document.getElementById("tabLaws").textContent = isEn ? "1. Seven Laws Lab" : "1. مختبر القوانين السبعة";
+  document.getElementById("tabLexicon").textContent = isEn ? `2. Talking Lexicon (${allEntries.length})` : `2. المعجم الناطق (${allEntries.length} مدخلاً)`;
+  document.getElementById("tabQuiz").textContent = isEn ? "3. Auditory Deduction Quiz" : "3. تحدي الاستنتاج السمعي";
+}
+
+window.addEventListener("DOMContentLoaded", initDatabase);
+</script>
 </body>
 </html>

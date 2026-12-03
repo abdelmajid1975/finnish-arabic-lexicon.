@@ -1,0 +1,94 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="55%" stop-color="#0c2340"/>
+      <stop offset="100%" stop-color="#091a2f"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="50%" stop-color="#f5d76e"/>
+      <stop offset="100%" stop-color="#c59b27"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#071324" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- الخلفية والإطار -->
+  <rect width="1280" height="640" fill="url(#bgGrad)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+  <rect x="24" y="24" width="1232" height="592" rx="22" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-opacity="0.6"/>
+  <rect x="34" y="34" width="1212" height="572" rx="16" fill="none" stroke="#14b8a6" stroke-width="1" stroke-opacity="0.35"/>
+
+  <!-- شبكة الروابط اللغوية على اليمين -->
+  <g transform="translate(990, 310)">
+    <circle r="175" fill="none" stroke="#14b8a6" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.4"/>
+    <circle r="125" fill="none" stroke="url(#goldGrad)" stroke-width="2" opacity="0.65"/>
+    <circle r="68" fill="#0f294a" stroke="url(#goldGrad)" stroke-width="3"/>
+    <text y="-6" text-anchor="middle" fill="#f5d76e" font-family="Arial, sans-serif" font-size="28" font-weight="bold">v7.0</text>
+    <text y="24" text-anchor="middle" fill="#99f6e4" font-family="Arial, sans-serif" font-size="14">FI ↔ AR</text>
+
+    <!-- خطوط الربط -->
+    <line x1="-125" y1="0" x2="-68" y2="0" stroke="#f5d76e" stroke-width="2"/>
+    <line x1="68" y1="0" x2="125" y2="0" stroke="#2dd4bf" stroke-width="2"/>
+    <line x1="-88" y1="-88" x2="-48" y2="-48" stroke="#f5d76e" stroke-width="1.5"/>
+    <line x1="88" y1="-88" x2="48" y2="-48" stroke="#2dd4bf" stroke-width="1.5"/>
+    <line x1="-88" y1="88" x2="-48" y2="48" stroke="#f5d76e" stroke-width="1.5"/>
+    <line x1="88" y1="88" x2="48" y2="48" stroke="#2dd4bf" stroke-width="1.5"/>
+
+    <!-- عقد الحروف العربية (يسار الدائرة) -->
+    <circle cx="-145" cy="0" r="24" fill="#0c2340" stroke="#f5d76e" stroke-width="2"/>
+    <text x="-145" y="8" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="bold">ق</text>
+
+    <circle cx="-105" cy="-105" r="24" fill="#0c2340" stroke="#f5d76e" stroke-width="2"/>
+    <text x="-105" y="-97" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="bold">ح</text>
+
+    <circle cx="-105" cy="105" r="24" fill="#0c2340" stroke="#f5d76e" stroke-width="2"/>
+    <text x="-105" y="113" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="bold">ع</text>
+
+    <!-- عقد الحروف الفنلندية (يمين الدائرة) -->
+    <circle cx="145" cy="0" r="24" fill="#0c2340" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="145" y="8" text-anchor="middle" fill="#99f6e4" font-family="Arial, sans-serif" font-size="22" font-weight="bold">K</text>
+
+    <circle cx="105" cy="-105" r="24" fill="#0c2340" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="105" y="-97" text-anchor="middle" fill="#99f6e4" font-family="Arial, sans-serif" font-size="22" font-weight="bold">P</text>
+
+    <circle cx="105" cy="105" r="24" fill="#0c2340" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="105" y="113" text-anchor="middle" fill="#99f6e4" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Ä</text>
+  </g>
+
+  <!-- النصوص والعناوين على اليسار -->
+  <g transform="translate(80, 145)">
+    <rect x="0" y="-38" width="290" height="36" rx="18" fill="url(#tealGrad)"/>
+    <text x="145" y="-14" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="bold">COMPARATIVE LINGUISTICS • v7.0</text>
+
+    <text x="0" y="55" fill="url(#goldGrad)" font-family="Arial, sans-serif" font-size="44" font-weight="bold">المعجم المقارن الصوتي والدلالي</text>
+    <text x="0" y="112" fill="#ffffff" font-family="Arial, sans-serif" font-size="40" font-weight="bold">الفنلندي – العربي (v7.0)</text>
+
+    <line x1="0" y1="142" x2="640" y2="142" stroke="url(#goldGrad)" stroke-width="2" opacity="0.7"/>
+
+    <text x="0" y="185" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Finnish–Arabic Comparative Phonetic &amp; Semantic Lexicon</text>
+    <text x="0" y="222" fill="#94a3b8" font-family="Arial, sans-serif" font-size="19">Interactive Talking Platform • Unified JSON Database • Dual TTS</text>
+
+    <!-- بطاقات الإحصاءات السفلية -->
+    <g transform="translate(0, 275)">
+      <rect x="0" y="0" width="210" height="68" rx="12" fill="#0f294a" stroke="#f5d76e" stroke-width="1.5"/>
+      <text x="105" y="30" text-anchor="middle" fill="#f5d76e" font-family="Arial, sans-serif" font-size="22" font-weight="bold">995 Entries</text>
+      <text x="105" y="54" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="15">مدخلاً معجمياً موحداً</text>
+
+      <rect x="230" y="0" width="210" height="68" rx="12" fill="#0f294a" stroke="#2dd4bf" stroke-width="1.5"/>
+      <text x="335" y="30" text-anchor="middle" fill="#2dd4bf" font-family="Arial, sans-serif" font-size="22" font-weight="bold">7 Phonetic Laws</text>
+      <text x="335" y="54" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="15">القوانين الصوتية السبعة</text>
+
+      <rect x="460" y="0" width="210" height="68" rx="12" fill="#0f294a" stroke="#f5d76e" stroke-width="1.5"/>
+      <text x="565" y="30" text-anchor="middle" fill="#f5d76e" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Dual TTS</text>
+      <text x="565" y="54" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="15">نطق صوتي مزدوج واختبار</text>
+    </g>
+  </g>
+</svg>

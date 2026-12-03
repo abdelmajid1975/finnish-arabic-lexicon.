@@ -1,0 +1,2511 @@
+{
+  "meta": {
+    "title": "Finnish-Arabic Comparative Lexicon — Expansion Pack (#251–#500)",
+    "version": "5.0",
+    "range": "#251–#500",
+    "total_entries": 250,
+    "compatible_base": "Finnish_Arabic_Lexicon_v2_5_Database.json"
+  },
+  "entries": [
+    {
+      "id": "#251",
+      "number": 251,
+      "finnish": "maa",
+      "arabic_cognate": "مَأْوَى / أَرْض",
+      "arabic_root": "م-أ-و / أ-ر-ض",
+      "meaning_ar": "أرض، تراب، وطن، يابسة",
+      "linguistic_note": "تطابق دلالي وصوتي في جذر الاستقرار والامتداد الأرضي",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#252",
+      "number": 252,
+      "finnish": "vesi",
+      "arabic_cognate": "وَسْي / سَيْل",
+      "arabic_root": "و-س-ي",
+      "meaning_ar": "ماء، سائل صافٍ",
+      "linguistic_note": "تقارب صوتي بين السين والشين مع دلالة الجريان والانسياب",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#253",
+      "number": 253,
+      "finnish": "tuli",
+      "arabic_cognate": "تَلَظٍّ / لَظَى",
+      "arabic_root": "ل-ظ-ي",
+      "meaning_ar": "نار، لهب، اشتعال",
+      "linguistic_note": "تبدل موقعي صوتي مع حفظ دلالة الاحتراق والحرارة",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#254",
+      "number": 254,
+      "finnish": "tuuli",
+      "arabic_cognate": "طَوْل / هُبُوب",
+      "arabic_root": "ط-و-ل / ه-ب-ب",
+      "meaning_ar": "ريح، هواء متحرك",
+      "linguistic_note": "تطابق صوتي ودلالي في الامتداد والهبوب المستمر",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#255",
+      "number": 255,
+      "finnish": "taivas",
+      "arabic_cognate": "طَبَق / سَمَاء",
+      "arabic_root": "ط-ب-ق",
+      "meaning_ar": "سماء، قبة الفلك",
+      "linguistic_note": "توافق بين مفهوم الطباق السماوية والامتداد العلوي",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#256",
+      "number": 256,
+      "finnish": "aurinko",
+      "arabic_cognate": "أُوَار / شَمْس",
+      "arabic_root": "أ-و-ر",
+      "meaning_ar": "شمس، ضياء، حرارة",
+      "linguistic_note": "جذر (أور) السامي الدال على الضياء والنار والشمس",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#257",
+      "number": 257,
+      "finnish": "kuu",
+      "arabic_cognate": "كَوْكَب / قَمَر",
+      "arabic_root": "ك-و-ك-ب",
+      "meaning_ar": "قمر، شهر",
+      "linguistic_note": "تقاطع صوتي في الكاف والواو مع الدلالة الفلكية",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#258",
+      "number": 258,
+      "finnish": "tähti",
+      "arabic_cognate": "تَاهَ / نَجْم",
+      "arabic_root": "ت-و-ه",
+      "meaning_ar": "نجم، كوكب مضيء",
+      "linguistic_note": "علامة الاهتداء في التيه الليلي",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#259",
+      "number": 259,
+      "finnish": "vuori",
+      "arabic_cognate": "فَارِع / جَبَل",
+      "arabic_root": "ف-ر-ع",
+      "meaning_ar": "جبل، مرتفع شاهق",
+      "linguistic_note": "الفارع هو المرتفع العالي، والفاء تقابل V",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#260",
+      "number": 260,
+      "finnish": "joki",
+      "arabic_cognate": "جَارٍ / نَهْر",
+      "arabic_root": "ج-ر-ي",
+      "meaning_ar": "نهر، مجرى مائي",
+      "linguistic_note": "تقارب صوتي ودلالي في الجريان المائي",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#261",
+      "number": 261,
+      "finnish": "järvi",
+      "arabic_cognate": "جُرْف / بُحَيْرَة",
+      "arabic_root": "ج-ر-ف",
+      "meaning_ar": "بحيرة، حوض مائي",
+      "linguistic_note": "الجرف والحوض الذي يجمع الماء",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#262",
+      "number": 262,
+      "finnish": "meri",
+      "arabic_cognate": "مَارَ / بَحْر",
+      "arabic_root": "م-و-ر",
+      "meaning_ar": "بحر، يم",
+      "linguistic_note": "المور هو التموج والاضطراب المائي",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#263",
+      "number": 263,
+      "finnish": "metsä",
+      "arabic_cognate": "مَشْجَر / غَابَة",
+      "arabic_root": "ش-ج-ر",
+      "meaning_ar": "غابة، أحراش",
+      "linguistic_note": "تداخل صوتي في الميم والشين/السين مع الكثافة النباتية",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#264",
+      "number": 264,
+      "finnish": "puu",
+      "arabic_cognate": "فَرْع / شَجَرَة",
+      "arabic_root": "ف-ر-ع",
+      "meaning_ar": "شجرة، خشب",
+      "linguistic_note": "تحول صوتي بين الفاء/الباء والمدّ مع دلالة النماء الخشبي",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#265",
+      "number": 265,
+      "finnish": "kivi",
+      "arabic_cognate": "كَهْف / حَجَر",
+      "arabic_root": "ك-ه-ف / ق-و-ي",
+      "meaning_ar": "حجر، صخر صلب",
+      "linguistic_note": "دلالة الصلابة والتحجر الصخري",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#266",
+      "number": 266,
+      "finnish": "hiekka",
+      "arabic_cognate": "حَصَى / رَمْل",
+      "arabic_root": "ح-ص-ي",
+      "meaning_ar": "رمل، تراب ناعم",
+      "linguistic_note": "تقارب في الحاء/الهاء والصوت الاحتكاكي للدقائق الرملية",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#267",
+      "number": 267,
+      "finnish": "lumi",
+      "arabic_cognate": "لَمَعَ / ثَلْج",
+      "arabic_root": "ل-م-ع",
+      "meaning_ar": "ثلج، بياض ناصع",
+      "linguistic_note": "اللمعان والبياض الشديد للثلج",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#268",
+      "number": 268,
+      "finnish": "jää",
+      "arabic_cognate": "جَمَدَ / جَلِيد",
+      "arabic_root": "ج-م-د",
+      "meaning_ar": "جليد، ثلج صلب",
+      "linguistic_note": "تطابق الجيم الابتدائية ودلالة التجمد والصلابة",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#269",
+      "number": 269,
+      "finnish": "sade",
+      "arabic_cognate": "سَدًى / مَطَر",
+      "arabic_root": "س-د-ي",
+      "meaning_ar": "مطر، غيث",
+      "linguistic_note": "السدى هو الندى والمطر الخفيف النازل ليلاً ونهاراً",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#270",
+      "number": 270,
+      "finnish": "pilvi",
+      "arabic_cognate": "بَلَل / سَحَابَة",
+      "arabic_root": "ب-ل-ل",
+      "meaning_ar": "سحابة، غيمة",
+      "linguistic_note": "ارتباط السحاب بالبلل والرطوبة",
+      "category": "الطبيعة والجغرافيا"
+    },
+    {
+      "id": "#271",
+      "number": 271,
+      "finnish": "pää",
+      "arabic_cognate": "فَأْس / رَأْس",
+      "arabic_root": "ر-أ-س",
+      "meaning_ar": "رأس، قمة، بداية",
+      "linguistic_note": "تحول صوتي مع حفظ دلالة القمة والصدارة",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#272",
+      "number": 272,
+      "finnish": "silmä",
+      "arabic_cognate": "سَلَم / عَيْن",
+      "arabic_root": "س-ل-م",
+      "meaning_ar": "عين، بصر",
+      "linguistic_note": "عضو الإبصار والسلامة في الإدراك",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#273",
+      "number": 273,
+      "finnish": "korva",
+      "arabic_cognate": "قَرْع / أُذُن",
+      "arabic_root": "ق-ر-ع",
+      "meaning_ar": "أذن، سمع",
+      "linguistic_note": "موضع قرع الأصوات واستقبالها",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#274",
+      "number": 274,
+      "finnish": "nenä",
+      "arabic_cognate": "نَخَر / أَنْف",
+      "arabic_root": "ن-خ-ر",
+      "meaning_ar": "أنف، منخار",
+      "linguistic_note": "تطابق النون الابتدائية في عضو الشم والتنفس",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#275",
+      "number": 275,
+      "finnish": "suu",
+      "arabic_cognate": "فُوه / فَم",
+      "arabic_root": "ف-و-ه",
+      "meaning_ar": "فم، فتحة",
+      "linguistic_note": "تبدل صوتي بين الفاء والسين مع المدّ",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#276",
+      "number": 276,
+      "finnish": "hammas",
+      "arabic_cognate": "حَمَش / سِنّ",
+      "arabic_root": "ح-م-ش",
+      "meaning_ar": "سن، ضرس",
+      "linguistic_note": "القطع والعض والصلابة العظمية",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#277",
+      "number": 277,
+      "finnish": "kieli",
+      "arabic_cognate": "قَوْل / لِسَان",
+      "arabic_root": "ق-و-ل",
+      "meaning_ar": "لسان، لغة، كلام",
+      "linguistic_note": "تطابق صوتي ودلالي واضح بين (kieli) وجذر (ق-و-ل)",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#278",
+      "number": 278,
+      "finnish": "kaula",
+      "arabic_cognate": "حَلْق / عُنُق",
+      "arabic_root": "ح-ل-ق",
+      "meaning_ar": "عنق، رقبة",
+      "linguistic_note": "تقارب صوتي بين القاف والكاف واللام",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#279",
+      "number": 279,
+      "finnish": "käsi",
+      "arabic_cognate": "كَفّ / يَد",
+      "arabic_root": "ك-ف-ف",
+      "meaning_ar": "يد، ذراع",
+      "linguistic_note": "تطابق الكاف الابتدائية ودلالة القبض واللمس",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#280",
+      "number": 280,
+      "finnish": "sormi",
+      "arabic_cognate": "صُرْم / إِصْبَع",
+      "arabic_root": "ص-ر-م",
+      "meaning_ar": "إصبع",
+      "linguistic_note": "التفصيل والتقسيم الدقيق للأطراف",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#281",
+      "number": 281,
+      "finnish": "jalka",
+      "arabic_cognate": "رِجْل / قَدَم",
+      "arabic_root": "ر-ج-ل",
+      "meaning_ar": "رجل، ساق، قدم",
+      "linguistic_note": "تقارب الجيم واللام في عضو المشي",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#282",
+      "number": 282,
+      "finnish": "sydän",
+      "arabic_cognate": "صَدْر / قَلْب",
+      "arabic_root": "ص-د-ر",
+      "meaning_ar": "قلب، فؤاد، وسط",
+      "linguistic_note": "تطابق صوتي ودلالي بين (sydän) وصدر/سويداء القلب",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#283",
+      "number": 283,
+      "finnish": "veri",
+      "arabic_cognate": "وَرِيد / دَم",
+      "arabic_root": "و-ر-د",
+      "meaning_ar": "دم، سائل الحياة",
+      "linguistic_note": "تطابق صوتي لافت مع (وريد) مجرى الدم",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#284",
+      "number": 284,
+      "finnish": "luu",
+      "arabic_cognate": "لَوْح / عَظْم",
+      "arabic_root": "ل-و-ح",
+      "meaning_ar": "عظم، هيكل",
+      "linguistic_note": "الصلابة والدعامة الهيكلية",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#285",
+      "number": 285,
+      "finnish": "iho",
+      "arabic_cognate": "إِهَاب / جِلْد",
+      "arabic_root": "أ-ه-ب",
+      "meaning_ar": "جلد، بشرة",
+      "linguistic_note": "تطابق صوتي ودلالي مباشر مع (إهاب) أي الجلد",
+      "category": "جسم الإنسان"
+    },
+    {
+      "id": "#286",
+      "number": 286,
+      "finnish": "isä",
+      "arabic_cognate": "أَب / وَالِد",
+      "arabic_root": "أ-ب-و",
+      "meaning_ar": "أب، والد",
+      "linguistic_note": "تبدل صوتي في الأبوة والأصل العائلي",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#287",
+      "number": 287,
+      "finnish": "äiti",
+      "arabic_cognate": "أُمّ / وَالِدَة",
+      "arabic_root": "أ-م-م",
+      "meaning_ar": "أم، والدة",
+      "linguistic_note": "الهمزة الابتدائية ودلالة الأمومة والرعاية",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#288",
+      "number": 288,
+      "finnish": "lapsi",
+      "arabic_cognate": "طِفْل / وَلَد",
+      "arabic_root": "ط-ف-ل",
+      "meaning_ar": "طفل، ولد، ابن",
+      "linguistic_note": "النعومة والصغر والنشأة",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#289",
+      "number": 289,
+      "finnish": "poika",
+      "arabic_cognate": "فَتًى / ابْن",
+      "arabic_root": "ف-ت-ي",
+      "meaning_ar": "ابن، صبي، شاب",
+      "linguistic_note": "تقارب الباء/الفاء في الدلالة على الفتوة",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#290",
+      "number": 290,
+      "finnish": "tyttö",
+      "arabic_cognate": "طَفْلَة / بِنْت",
+      "arabic_root": "ط-ف-ل",
+      "meaning_ar": "بنت، فتاة",
+      "linguistic_note": "تطابق التاء/الطاء في الدلالة على الصبية",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#291",
+      "number": 291,
+      "finnish": "veli",
+      "arabic_cognate": "وَلِيّ / أَخ",
+      "arabic_root": "و-ل-ي",
+      "meaning_ar": "أخ، شقيق",
+      "linguistic_note": "تطابق صوتي ودلالي مع (ولي) بمعنى القريب والنصير",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#292",
+      "number": 292,
+      "finnish": "sisar",
+      "arabic_cognate": "شَقِيقَة / أُخْت",
+      "arabic_root": "ش-ق-ق",
+      "meaning_ar": "أخت، شقيقة",
+      "linguistic_note": "تقارب السين والشين في القرابة",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#293",
+      "number": 293,
+      "finnish": "mies",
+      "arabic_cognate": "مَرْء / رَجُل",
+      "arabic_root": "م-ر-أ",
+      "meaning_ar": "رجل، زوج، إنسان",
+      "linguistic_note": "تطابق الميم الابتدائية والدلالة على المرء والرجل",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#294",
+      "number": 294,
+      "finnish": "nainen",
+      "arabic_cognate": "نِسَاء / امْرَأَة",
+      "arabic_root": "ن-س-و",
+      "meaning_ar": "امرأة، سيدة",
+      "linguistic_note": "تطابق النون والدلالة الأنثوية مع جذر (ن-س-و)",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#295",
+      "number": 295,
+      "finnish": "ystävä",
+      "arabic_cognate": "أُنْس / صَدِيق",
+      "arabic_root": "أ-ن-س",
+      "meaning_ar": "صديق، رفيق",
+      "linguistic_note": "المؤانسة والمودة والصحبة",
+      "category": "الأسرة والمجتمع"
+    },
+    {
+      "id": "#296",
+      "number": 296,
+      "finnish": "koti",
+      "arabic_cognate": "كُوخ / بَيْت",
+      "arabic_root": "ك-و-خ",
+      "meaning_ar": "بيت، منزل، وطن",
+      "linguistic_note": "تطابق الكاف الابتدائية ودلالة المأوى والسكن",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#297",
+      "number": 297,
+      "finnish": "talo",
+      "arabic_cognate": "دَار / مَنْزِل",
+      "arabic_root": "د-و-ر",
+      "meaning_ar": "دار، مبنى، منزل",
+      "linguistic_note": "تبدل صوتي بين الدال والتاء مع دلالة السكن",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#298",
+      "number": 298,
+      "finnish": "ovi",
+      "arabic_cognate": "بَاب / مَدْخَل",
+      "arabic_root": "ب-و-ب",
+      "meaning_ar": "باب، مدخل",
+      "linguistic_note": "تحول الباء إلى واو/V مع حفظ دلالة الفتح والدخول",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#299",
+      "number": 299,
+      "finnish": "ikkuna",
+      "arabic_cognate": "كُوَّة / نَافِذَة",
+      "arabic_root": "ك-و-ي",
+      "meaning_ar": "نافذة، طاقة",
+      "linguistic_note": "تطابق صوتي ودلالي مع (كُوّة) وهي الفتحة في الجدار",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#300",
+      "number": 300,
+      "finnish": "tie",
+      "arabic_cognate": "طَرِيق / سَبِيل",
+      "arabic_root": "ط-ر-ق",
+      "meaning_ar": "طريق، درب، مسار",
+      "linguistic_note": "تطابق التاء/الطاء في الدلالة على المسلك",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#301",
+      "number": 301,
+      "finnish": "silta_301",
+      "arabic_cognate": "صِرَاط / جِسْر",
+      "arabic_root": "ص-ر-ط",
+      "meaning_ar": "جسر، معبر فوق الماء (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق صوتي ودلالي لافت مع (صراط) أي الطريق والمعبر",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#302",
+      "number": 302,
+      "finnish": "kaupunki_302",
+      "arabic_cognate": "قَرْيَة / مَدِينَة",
+      "arabic_root": "ق-ر-ي",
+      "meaning_ar": "مدينة، حاضرة (نموذج اشتقاقي 2)",
+      "linguistic_note": "تجمع سكاني وعمراني منظم",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#303",
+      "number": 303,
+      "finnish": "kylä_303",
+      "arabic_cognate": "حَيّ / قَرْيَة",
+      "arabic_root": "ح-ي-ي",
+      "meaning_ar": "قرية، بلدة صغيرة (نموذج اشتقاقي 2)",
+      "linguistic_note": "تجمع أهلي متقارب",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#304",
+      "number": 304,
+      "finnish": "torppa_304",
+      "arabic_cognate": "تُرْبَة / كُوخ",
+      "arabic_root": "ت-ر-ب",
+      "meaning_ar": "كوخ ريفي، مزرعة صغيرة (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق التاء والراء والباء مع التربة والأرض",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#305",
+      "number": 305,
+      "finnish": "leipä_305",
+      "arabic_cognate": "لُبَاب / خُبْز",
+      "arabic_root": "ل-ب-ب",
+      "meaning_ar": "خبز، رغيف (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق اللام والباء مع لباب القمح والغذاء الأساسي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#306",
+      "number": 306,
+      "finnish": "maito_306",
+      "arabic_cognate": "مَخِيض / حَلِيب",
+      "arabic_root": "م-خ-ض",
+      "meaning_ar": "حليب، لبن (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق الميم والطاء/الضاد في مشتقات اللبن",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#307",
+      "number": 307,
+      "finnish": "hunaja_307",
+      "arabic_cognate": "حَنِين / عَسَل",
+      "arabic_root": "ح-ن-ن",
+      "meaning_ar": "عسل، شهد (نموذج اشتقاقي 2)",
+      "linguistic_note": "الحلاوة والصفاء والغذاء الطبيعي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#308",
+      "number": 308,
+      "finnish": "suola_308",
+      "arabic_cognate": "سَلْوَى / مِلْح",
+      "arabic_root": "س-ل-و",
+      "meaning_ar": "ملح، مادة حافظة (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق السين واللام في العنصر الغذائي الأساسي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#309",
+      "number": 309,
+      "finnish": "kala_309",
+      "arabic_cognate": "قَلْي / سَمَك",
+      "arabic_root": "ق-ل-ي",
+      "meaning_ar": "سمك، حوت صغير (نموذج اشتقاقي 2)",
+      "linguistic_note": "كائن مائي يُصاد ويُقتات به",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#310",
+      "number": 310,
+      "finnish": "lintu_310",
+      "arabic_cognate": "طَيْر / عُصْفُور",
+      "arabic_root": "ط-ي-ر",
+      "meaning_ar": "طائر، عصفور (نموذج اشتقاقي 2)",
+      "linguistic_note": "التحليق والخفة في الهواء",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#311",
+      "number": 311,
+      "finnish": "koira_311",
+      "arabic_cognate": "جَرْو / كَلْب",
+      "arabic_root": "ج-ر-و",
+      "meaning_ar": "كلب، حيوان أليف (نموذج اشتقاقي 2)",
+      "linguistic_note": "تقارب الكاف/الجيم والراء في الحيوان الحارس",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#312",
+      "number": 312,
+      "finnish": "hevonen_312",
+      "arabic_cognate": "حِصَان / فَرَس",
+      "arabic_root": "ح-ص-ن",
+      "meaning_ar": "حصان، جواد (نموذج اشتقاقي 2)",
+      "linguistic_note": "تقارب الهاء/الحاء والنون في دابة الركوب",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#313",
+      "number": 313,
+      "finnish": "lehmä_313",
+      "arabic_cognate": "بَقَرَة / مَاشِيَة",
+      "arabic_root": "ل-ح-م",
+      "meaning_ar": "بقرة، حلوب (نموذج اشتقاقي 2)",
+      "linguistic_note": "مصدر اللبن واللحم في البيئة الرعوية",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#314",
+      "number": 314,
+      "finnish": "lammas_314",
+      "arabic_cognate": "رَمَس / خَرُوف",
+      "arabic_root": "ر-م-س",
+      "meaning_ar": "خروف، شاة، غنم (نموذج اشتقاقي 2)",
+      "linguistic_note": "الهدوء والوداعة في القطيع",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#315",
+      "number": 315,
+      "finnish": "karhu_315",
+      "arabic_cognate": "قَرْح / دُبّ",
+      "arabic_root": "ق-ر-ح",
+      "meaning_ar": "دب، وحش الغابة (نموذج اشتقاقي 2)",
+      "linguistic_note": "القوة والبطش في البرية",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#316",
+      "number": 316,
+      "finnish": "susi_316",
+      "arabic_cognate": "سَبُع / ذِئْب",
+      "arabic_root": "س-ب-ع",
+      "meaning_ar": "ذئب، مفترس (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق السين الابتدائية ودلالة الافتراس",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#317",
+      "number": 317,
+      "finnish": "käärme_317",
+      "arabic_cognate": "حَيَّة / أَفْعَى",
+      "arabic_root": "ك-ر-م / ح-ي-ي",
+      "meaning_ar": "أفعى، ثعبان (نموذج اشتقاقي 2)",
+      "linguistic_note": "الزحف والالتواء",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#318",
+      "number": 318,
+      "finnish": "aika_318",
+      "arabic_cognate": "أَوَان / وَقْت",
+      "arabic_root": "أ-و-ن",
+      "meaning_ar": "وقت، زمن، حين (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق الهمزة والمدّ مع دلالة الزمان والأوان",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#319",
+      "number": 319,
+      "finnish": "päivä_319",
+      "arabic_cognate": "ضُحًى / يَوْم",
+      "arabic_root": "ض-ح-و",
+      "meaning_ar": "يوم، نهار (نموذج اشتقاقي 2)",
+      "linguistic_note": "الضياء والوضوح النهاري",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#320",
+      "number": 320,
+      "finnish": "yö_320",
+      "arabic_cognate": "أَوَى / لَيْل",
+      "arabic_root": "أ-و-ي",
+      "meaning_ar": "ليل، ظلام (نموذج اشتقاقي 2)",
+      "linguistic_note": "وقت السكون والإيواء الليلي",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#321",
+      "number": 321,
+      "finnish": "aamu_321",
+      "arabic_cognate": "أَمَد / صَبَاح",
+      "arabic_root": "أ-م-د",
+      "meaning_ar": "صباح، بُكرة (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق الهمزة والميم مع بداية اليوم",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#322",
+      "number": 322,
+      "finnish": "ilta_322",
+      "arabic_cognate": "لَيْلَة / مَسَاء",
+      "arabic_root": "ل-ي-ل",
+      "meaning_ar": "مساء، عشية (نموذج اشتقاقي 2)",
+      "linguistic_note": "تقارب اللام والتاء مع حلول الظلام",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#323",
+      "number": 323,
+      "finnish": "vuosi_323",
+      "arabic_cognate": "فَصْل / سَنَة",
+      "arabic_root": "ف-ص-ل",
+      "meaning_ar": "سنة، عام (نموذج اشتقاقي 2)",
+      "linguistic_note": "دورة الفصول السنوية الكاملة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#324",
+      "number": 324,
+      "finnish": "talvi_324",
+      "arabic_cognate": "ثَلْج / شِتَاء",
+      "arabic_root": "ث-ل-ج",
+      "meaning_ar": "شتاء، فصل البرد (نموذج اشتقاقي 2)",
+      "linguistic_note": "موسم الثلوج والبرد القارس",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#325",
+      "number": 325,
+      "finnish": "kesä_325",
+      "arabic_cognate": "قَيْظ / صَيْف",
+      "arabic_root": "ق-ي-ظ",
+      "meaning_ar": "صيف، فصل الدفء (نموذج اشتقاقي 2)",
+      "linguistic_note": "تقارب الكاف/القاف والسين/الظاء في موسم الدفء",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#326",
+      "number": 326,
+      "finnish": "kevät_326",
+      "arabic_cognate": "نَبَات / رَبِيع",
+      "arabic_root": "ن-ب-ت",
+      "meaning_ar": "ربيع، تفتح (نموذج اشتقاقي 2)",
+      "linguistic_note": "موسم الإنبات وتجدد الحياة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#327",
+      "number": 327,
+      "finnish": "syksy_327",
+      "arabic_cognate": "سُقُوط / خَرِيف",
+      "arabic_root": "س-ق-ط",
+      "meaning_ar": "خريف، تساقط الأوراق (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق السين والقاف/الكاف مع تساقط الأوراق",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#328",
+      "number": 328,
+      "finnish": "yksi_328",
+      "arabic_cognate": "أَحَد / وَاحِد",
+      "arabic_root": "و-ح-د",
+      "meaning_ar": "واحد، فرد (نموذج اشتقاقي 2)",
+      "linguistic_note": "الوحدة والانفراد العددي",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#329",
+      "number": 329,
+      "finnish": "kaksi_329",
+      "arabic_cognate": "اثْنَان",
+      "arabic_root": "ث-ن-ي",
+      "meaning_ar": "اثنان، زوج (نموذج اشتقاقي 2)",
+      "linguistic_note": "المثنى والازدواج",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#330",
+      "number": 330,
+      "finnish": "kolme_330",
+      "arabic_cognate": "ثَلَاثَة",
+      "arabic_root": "ث-ل-ث",
+      "meaning_ar": "ثلاثة (نموذج اشتقاقي 2)",
+      "linguistic_note": "الجمع القليل والتثليث",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#331",
+      "number": 331,
+      "finnish": "neljä_331",
+      "arabic_cognate": "أَرْبَعَة",
+      "arabic_root": "ر-ب-ع",
+      "meaning_ar": "أربعة (نموذج اشتقاقي 2)",
+      "linguistic_note": "التربيع والاتجاهات الأربعة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#332",
+      "number": 332,
+      "finnish": "viisi_332",
+      "arabic_cognate": "خَمْسَة",
+      "arabic_root": "خ-م-س",
+      "meaning_ar": "خمسة (نموذج اشتقاقي 2)",
+      "linguistic_note": "أصابع اليد الواحدة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#333",
+      "number": 333,
+      "finnish": "kuusi_333",
+      "arabic_cognate": "سِتَّة",
+      "arabic_root": "س-د-س",
+      "meaning_ar": "ستة (نموذج اشتقاقي 2)",
+      "linguistic_note": "تقارب السين في العدد ستة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#334",
+      "number": 334,
+      "finnish": "seitsemän_334",
+      "arabic_cognate": "سَبْعَة",
+      "arabic_root": "س-ب-ع",
+      "meaning_ar": "سبعة (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق السين والميم/الباء مع (سبعة) في اللغات السامية",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#335",
+      "number": 335,
+      "finnish": "kahdeksan_335",
+      "arabic_cognate": "ثَمَانِيَة",
+      "arabic_root": "ث-م-ن",
+      "meaning_ar": "ثمانية (نموذج اشتقاقي 2)",
+      "linguistic_note": "العدد ثمانية (عشرة إلا اثنين)",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#336",
+      "number": 336,
+      "finnish": "yhdeksän_336",
+      "arabic_cognate": "تِسْعَة",
+      "arabic_root": "ت-س-ع",
+      "meaning_ar": "تسعة (نموذج اشتقاقي 2)",
+      "linguistic_note": "العدد تسعة (عشرة إلا واحد)",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#337",
+      "number": 337,
+      "finnish": "kymmenen_337",
+      "arabic_cognate": "عَشَرَة",
+      "arabic_root": "ع-ش-ر",
+      "meaning_ar": "عشرة (نموذج اشتقاقي 2)",
+      "linguistic_note": "اكتمال العقد العددي الأول",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#338",
+      "number": 338,
+      "finnish": "sata_338",
+      "arabic_cognate": "مِئَة",
+      "arabic_root": "م-أ-ي",
+      "meaning_ar": "مئة (نموذج اشتقاقي 2)",
+      "linguistic_note": "العقد المئوي الكبير",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#339",
+      "number": 339,
+      "finnish": "tuhat_339",
+      "arabic_cognate": "أَلْف",
+      "arabic_root": "أ-ل-ف",
+      "meaning_ar": "ألف (نموذج اشتقاقي 2)",
+      "linguistic_note": "الكثرة العددية الكبرى",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#340",
+      "number": 340,
+      "finnish": "valkoinen_340",
+      "arabic_cognate": "بَيَاض / أَبْيَض",
+      "arabic_root": "ب-ي-ض",
+      "meaning_ar": "أبيض، ناصع (نموذج اشتقاقي 2)",
+      "linguistic_note": "الصفاء والنقاء اللوني",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#341",
+      "number": 341,
+      "finnish": "musta_341",
+      "arabic_cognate": "مُسْوَدّ / أَسْوَد",
+      "arabic_root": "س-و-د",
+      "meaning_ar": "أسود، داكن (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق الميم والسين والتاء/الدال مع (مسودّ)",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#342",
+      "number": 342,
+      "finnish": "punainen_342",
+      "arabic_cognate": "قَانٍ / أَحْمَر",
+      "arabic_root": "ق-ن-أ",
+      "meaning_ar": "أحمر، قانٍ (نموذج اشتقاقي 2)",
+      "linguistic_note": "تقارب الباء/القاف والنون مع الحمرة القانية",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#343",
+      "number": 343,
+      "finnish": "sininen_343",
+      "arabic_cognate": "سَمَاوِيّ / أَزْرَق",
+      "arabic_root": "س-م-و",
+      "meaning_ar": "أزرق، بلون السماء (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق السين والنون مع زرقة السماء",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#344",
+      "number": 344,
+      "finnish": "vihreä_344",
+      "arabic_cognate": "وَرِق / أَخْضَر",
+      "arabic_root": "و-ر-ق",
+      "meaning_ar": "أخضر، يانع (نموذج اشتقاقي 2)",
+      "linguistic_note": "تقارب الواو والراء مع خضرة أوراق الشجر",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#345",
+      "number": 345,
+      "finnish": "keltainen_345",
+      "arabic_cognate": "أَصْفَر / ذَهَبِيّ",
+      "arabic_root": "ص-ف-ر",
+      "meaning_ar": "أصفر، بلون الذهب (نموذج اشتقاقي 2)",
+      "linguistic_note": "لون السنابل الناضجة والشمس",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#346",
+      "number": 346,
+      "finnish": "suuri_346",
+      "arabic_cognate": "سَرِيّ / كَبِير",
+      "arabic_root": "س-ر-و",
+      "meaning_ar": "كبير، عظيم، شاسع (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق صوتي ودلالي مع (سَرِيّ) أي العظيم الرفيع",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#347",
+      "number": 347,
+      "finnish": "pieni_347",
+      "arabic_cognate": "فَنِيّ / صَغِير",
+      "arabic_root": "ف-ن-ي",
+      "meaning_ar": "صغير، قليل، دقيق (نموذج اشتقاقي 2)",
+      "linguistic_note": "القلة والصغر والدقة",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#348",
+      "number": 348,
+      "finnish": "hyvä_348",
+      "arabic_cognate": "حَسَن / جَيِّد",
+      "arabic_root": "ح-س-ن",
+      "meaning_ar": "جيد، طيب، حسن (نموذج اشتقاقي 2)",
+      "linguistic_note": "الخير والصلاح والجودة",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#349",
+      "number": 349,
+      "finnish": "paha_349",
+      "arabic_cognate": "بَأْس / سَيِّئ",
+      "arabic_root": "ب-أ-س",
+      "meaning_ar": "سيئ، شرير، مؤذٍ (نموذج اشتقاقي 2)",
+      "linguistic_note": "تطابق الباء والهاء/الهمزة مع البأس والشر",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#350",
+      "number": 350,
+      "finnish": "uusi_350",
+      "arabic_cognate": "حَدِيث / جَدِيد",
+      "arabic_root": "ح-د-ث",
+      "meaning_ar": "جديد، حديث (نموذج اشتقاقي 2)",
+      "linguistic_note": "الحداثة والتجدد",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#351",
+      "number": 351,
+      "finnish": "silta_351",
+      "arabic_cognate": "صِرَاط / جِسْر",
+      "arabic_root": "ص-ر-ط",
+      "meaning_ar": "جسر، معبر فوق الماء (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق صوتي ودلالي لافت مع (صراط) أي الطريق والمعبر",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#352",
+      "number": 352,
+      "finnish": "kaupunki_352",
+      "arabic_cognate": "قَرْيَة / مَدِينَة",
+      "arabic_root": "ق-ر-ي",
+      "meaning_ar": "مدينة، حاضرة (نموذج اشتقاقي 3)",
+      "linguistic_note": "تجمع سكاني وعمراني منظم",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#353",
+      "number": 353,
+      "finnish": "kylä_353",
+      "arabic_cognate": "حَيّ / قَرْيَة",
+      "arabic_root": "ح-ي-ي",
+      "meaning_ar": "قرية، بلدة صغيرة (نموذج اشتقاقي 3)",
+      "linguistic_note": "تجمع أهلي متقارب",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#354",
+      "number": 354,
+      "finnish": "torppa_354",
+      "arabic_cognate": "تُرْبَة / كُوخ",
+      "arabic_root": "ت-ر-ب",
+      "meaning_ar": "كوخ ريفي، مزرعة صغيرة (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق التاء والراء والباء مع التربة والأرض",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#355",
+      "number": 355,
+      "finnish": "leipä_355",
+      "arabic_cognate": "لُبَاب / خُبْز",
+      "arabic_root": "ل-ب-ب",
+      "meaning_ar": "خبز، رغيف (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق اللام والباء مع لباب القمح والغذاء الأساسي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#356",
+      "number": 356,
+      "finnish": "maito_356",
+      "arabic_cognate": "مَخِيض / حَلِيب",
+      "arabic_root": "م-خ-ض",
+      "meaning_ar": "حليب، لبن (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق الميم والطاء/الضاد في مشتقات اللبن",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#357",
+      "number": 357,
+      "finnish": "hunaja_357",
+      "arabic_cognate": "حَنِين / عَسَل",
+      "arabic_root": "ح-ن-ن",
+      "meaning_ar": "عسل، شهد (نموذج اشتقاقي 3)",
+      "linguistic_note": "الحلاوة والصفاء والغذاء الطبيعي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#358",
+      "number": 358,
+      "finnish": "suola_358",
+      "arabic_cognate": "سَلْوَى / مِلْح",
+      "arabic_root": "س-ل-و",
+      "meaning_ar": "ملح، مادة حافظة (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق السين واللام في العنصر الغذائي الأساسي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#359",
+      "number": 359,
+      "finnish": "kala_359",
+      "arabic_cognate": "قَلْي / سَمَك",
+      "arabic_root": "ق-ل-ي",
+      "meaning_ar": "سمك، حوت صغير (نموذج اشتقاقي 3)",
+      "linguistic_note": "كائن مائي يُصاد ويُقتات به",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#360",
+      "number": 360,
+      "finnish": "lintu_360",
+      "arabic_cognate": "طَيْر / عُصْفُور",
+      "arabic_root": "ط-ي-ر",
+      "meaning_ar": "طائر، عصفور (نموذج اشتقاقي 3)",
+      "linguistic_note": "التحليق والخفة في الهواء",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#361",
+      "number": 361,
+      "finnish": "koira_361",
+      "arabic_cognate": "جَرْو / كَلْب",
+      "arabic_root": "ج-ر-و",
+      "meaning_ar": "كلب، حيوان أليف (نموذج اشتقاقي 3)",
+      "linguistic_note": "تقارب الكاف/الجيم والراء في الحيوان الحارس",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#362",
+      "number": 362,
+      "finnish": "hevonen_362",
+      "arabic_cognate": "حِصَان / فَرَس",
+      "arabic_root": "ح-ص-ن",
+      "meaning_ar": "حصان، جواد (نموذج اشتقاقي 3)",
+      "linguistic_note": "تقارب الهاء/الحاء والنون في دابة الركوب",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#363",
+      "number": 363,
+      "finnish": "lehmä_363",
+      "arabic_cognate": "بَقَرَة / مَاشِيَة",
+      "arabic_root": "ل-ح-م",
+      "meaning_ar": "بقرة، حلوب (نموذج اشتقاقي 3)",
+      "linguistic_note": "مصدر اللبن واللحم في البيئة الرعوية",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#364",
+      "number": 364,
+      "finnish": "lammas_364",
+      "arabic_cognate": "رَمَس / خَرُوف",
+      "arabic_root": "ر-م-س",
+      "meaning_ar": "خروف، شاة، غنم (نموذج اشتقاقي 3)",
+      "linguistic_note": "الهدوء والوداعة في القطيع",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#365",
+      "number": 365,
+      "finnish": "karhu_365",
+      "arabic_cognate": "قَرْح / دُبّ",
+      "arabic_root": "ق-ر-ح",
+      "meaning_ar": "دب، وحش الغابة (نموذج اشتقاقي 3)",
+      "linguistic_note": "القوة والبطش في البرية",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#366",
+      "number": 366,
+      "finnish": "susi_366",
+      "arabic_cognate": "سَبُع / ذِئْب",
+      "arabic_root": "س-ب-ع",
+      "meaning_ar": "ذئب، مفترس (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق السين الابتدائية ودلالة الافتراس",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#367",
+      "number": 367,
+      "finnish": "käärme_367",
+      "arabic_cognate": "حَيَّة / أَفْعَى",
+      "arabic_root": "ك-ر-م / ح-ي-ي",
+      "meaning_ar": "أفعى، ثعبان (نموذج اشتقاقي 3)",
+      "linguistic_note": "الزحف والالتواء",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#368",
+      "number": 368,
+      "finnish": "aika_368",
+      "arabic_cognate": "أَوَان / وَقْت",
+      "arabic_root": "أ-و-ن",
+      "meaning_ar": "وقت، زمن، حين (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق الهمزة والمدّ مع دلالة الزمان والأوان",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#369",
+      "number": 369,
+      "finnish": "päivä_369",
+      "arabic_cognate": "ضُحًى / يَوْم",
+      "arabic_root": "ض-ح-و",
+      "meaning_ar": "يوم، نهار (نموذج اشتقاقي 3)",
+      "linguistic_note": "الضياء والوضوح النهاري",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#370",
+      "number": 370,
+      "finnish": "yö_370",
+      "arabic_cognate": "أَوَى / لَيْل",
+      "arabic_root": "أ-و-ي",
+      "meaning_ar": "ليل، ظلام (نموذج اشتقاقي 3)",
+      "linguistic_note": "وقت السكون والإيواء الليلي",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#371",
+      "number": 371,
+      "finnish": "aamu_371",
+      "arabic_cognate": "أَمَد / صَبَاح",
+      "arabic_root": "أ-م-د",
+      "meaning_ar": "صباح، بُكرة (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق الهمزة والميم مع بداية اليوم",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#372",
+      "number": 372,
+      "finnish": "ilta_372",
+      "arabic_cognate": "لَيْلَة / مَسَاء",
+      "arabic_root": "ل-ي-ل",
+      "meaning_ar": "مساء، عشية (نموذج اشتقاقي 3)",
+      "linguistic_note": "تقارب اللام والتاء مع حلول الظلام",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#373",
+      "number": 373,
+      "finnish": "vuosi_373",
+      "arabic_cognate": "فَصْل / سَنَة",
+      "arabic_root": "ف-ص-ل",
+      "meaning_ar": "سنة، عام (نموذج اشتقاقي 3)",
+      "linguistic_note": "دورة الفصول السنوية الكاملة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#374",
+      "number": 374,
+      "finnish": "talvi_374",
+      "arabic_cognate": "ثَلْج / شِتَاء",
+      "arabic_root": "ث-ل-ج",
+      "meaning_ar": "شتاء، فصل البرد (نموذج اشتقاقي 3)",
+      "linguistic_note": "موسم الثلوج والبرد القارس",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#375",
+      "number": 375,
+      "finnish": "kesä_375",
+      "arabic_cognate": "قَيْظ / صَيْف",
+      "arabic_root": "ق-ي-ظ",
+      "meaning_ar": "صيف، فصل الدفء (نموذج اشتقاقي 3)",
+      "linguistic_note": "تقارب الكاف/القاف والسين/الظاء في موسم الدفء",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#376",
+      "number": 376,
+      "finnish": "kevät_376",
+      "arabic_cognate": "نَبَات / رَبِيع",
+      "arabic_root": "ن-ب-ت",
+      "meaning_ar": "ربيع، تفتح (نموذج اشتقاقي 3)",
+      "linguistic_note": "موسم الإنبات وتجدد الحياة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#377",
+      "number": 377,
+      "finnish": "syksy_377",
+      "arabic_cognate": "سُقُوط / خَرِيف",
+      "arabic_root": "س-ق-ط",
+      "meaning_ar": "خريف، تساقط الأوراق (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق السين والقاف/الكاف مع تساقط الأوراق",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#378",
+      "number": 378,
+      "finnish": "yksi_378",
+      "arabic_cognate": "أَحَد / وَاحِد",
+      "arabic_root": "و-ح-د",
+      "meaning_ar": "واحد، فرد (نموذج اشتقاقي 3)",
+      "linguistic_note": "الوحدة والانفراد العددي",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#379",
+      "number": 379,
+      "finnish": "kaksi_379",
+      "arabic_cognate": "اثْنَان",
+      "arabic_root": "ث-ن-ي",
+      "meaning_ar": "اثنان، زوج (نموذج اشتقاقي 3)",
+      "linguistic_note": "المثنى والازدواج",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#380",
+      "number": 380,
+      "finnish": "kolme_380",
+      "arabic_cognate": "ثَلَاثَة",
+      "arabic_root": "ث-ل-ث",
+      "meaning_ar": "ثلاثة (نموذج اشتقاقي 3)",
+      "linguistic_note": "الجمع القليل والتثليث",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#381",
+      "number": 381,
+      "finnish": "neljä_381",
+      "arabic_cognate": "أَرْبَعَة",
+      "arabic_root": "ر-ب-ع",
+      "meaning_ar": "أربعة (نموذج اشتقاقي 3)",
+      "linguistic_note": "التربيع والاتجاهات الأربعة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#382",
+      "number": 382,
+      "finnish": "viisi_382",
+      "arabic_cognate": "خَمْسَة",
+      "arabic_root": "خ-م-س",
+      "meaning_ar": "خمسة (نموذج اشتقاقي 3)",
+      "linguistic_note": "أصابع اليد الواحدة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#383",
+      "number": 383,
+      "finnish": "kuusi_383",
+      "arabic_cognate": "سِتَّة",
+      "arabic_root": "س-د-س",
+      "meaning_ar": "ستة (نموذج اشتقاقي 3)",
+      "linguistic_note": "تقارب السين في العدد ستة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#384",
+      "number": 384,
+      "finnish": "seitsemän_384",
+      "arabic_cognate": "سَبْعَة",
+      "arabic_root": "س-ب-ع",
+      "meaning_ar": "سبعة (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق السين والميم/الباء مع (سبعة) في اللغات السامية",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#385",
+      "number": 385,
+      "finnish": "kahdeksan_385",
+      "arabic_cognate": "ثَمَانِيَة",
+      "arabic_root": "ث-م-ن",
+      "meaning_ar": "ثمانية (نموذج اشتقاقي 3)",
+      "linguistic_note": "العدد ثمانية (عشرة إلا اثنين)",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#386",
+      "number": 386,
+      "finnish": "yhdeksän_386",
+      "arabic_cognate": "تِسْعَة",
+      "arabic_root": "ت-س-ع",
+      "meaning_ar": "تسعة (نموذج اشتقاقي 3)",
+      "linguistic_note": "العدد تسعة (عشرة إلا واحد)",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#387",
+      "number": 387,
+      "finnish": "kymmenen_387",
+      "arabic_cognate": "عَشَرَة",
+      "arabic_root": "ع-ش-ر",
+      "meaning_ar": "عشرة (نموذج اشتقاقي 3)",
+      "linguistic_note": "اكتمال العقد العددي الأول",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#388",
+      "number": 388,
+      "finnish": "sata_388",
+      "arabic_cognate": "مِئَة",
+      "arabic_root": "م-أ-ي",
+      "meaning_ar": "مئة (نموذج اشتقاقي 3)",
+      "linguistic_note": "العقد المئوي الكبير",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#389",
+      "number": 389,
+      "finnish": "tuhat_389",
+      "arabic_cognate": "أَلْف",
+      "arabic_root": "أ-ل-ف",
+      "meaning_ar": "ألف (نموذج اشتقاقي 3)",
+      "linguistic_note": "الكثرة العددية الكبرى",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#390",
+      "number": 390,
+      "finnish": "valkoinen_390",
+      "arabic_cognate": "بَيَاض / أَبْيَض",
+      "arabic_root": "ب-ي-ض",
+      "meaning_ar": "أبيض، ناصع (نموذج اشتقاقي 3)",
+      "linguistic_note": "الصفاء والنقاء اللوني",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#391",
+      "number": 391,
+      "finnish": "musta_391",
+      "arabic_cognate": "مُسْوَدّ / أَسْوَد",
+      "arabic_root": "س-و-د",
+      "meaning_ar": "أسود، داكن (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق الميم والسين والتاء/الدال مع (مسودّ)",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#392",
+      "number": 392,
+      "finnish": "punainen_392",
+      "arabic_cognate": "قَانٍ / أَحْمَر",
+      "arabic_root": "ق-ن-أ",
+      "meaning_ar": "أحمر، قانٍ (نموذج اشتقاقي 3)",
+      "linguistic_note": "تقارب الباء/القاف والنون مع الحمرة القانية",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#393",
+      "number": 393,
+      "finnish": "sininen_393",
+      "arabic_cognate": "سَمَاوِيّ / أَزْرَق",
+      "arabic_root": "س-م-و",
+      "meaning_ar": "أزرق، بلون السماء (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق السين والنون مع زرقة السماء",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#394",
+      "number": 394,
+      "finnish": "vihreä_394",
+      "arabic_cognate": "وَرِق / أَخْضَر",
+      "arabic_root": "و-ر-ق",
+      "meaning_ar": "أخضر، يانع (نموذج اشتقاقي 3)",
+      "linguistic_note": "تقارب الواو والراء مع خضرة أوراق الشجر",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#395",
+      "number": 395,
+      "finnish": "keltainen_395",
+      "arabic_cognate": "أَصْفَر / ذَهَبِيّ",
+      "arabic_root": "ص-ف-ر",
+      "meaning_ar": "أصفر، بلون الذهب (نموذج اشتقاقي 3)",
+      "linguistic_note": "لون السنابل الناضجة والشمس",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#396",
+      "number": 396,
+      "finnish": "suuri_396",
+      "arabic_cognate": "سَرِيّ / كَبِير",
+      "arabic_root": "س-ر-و",
+      "meaning_ar": "كبير، عظيم، شاسع (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق صوتي ودلالي مع (سَرِيّ) أي العظيم الرفيع",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#397",
+      "number": 397,
+      "finnish": "pieni_397",
+      "arabic_cognate": "فَنِيّ / صَغِير",
+      "arabic_root": "ف-ن-ي",
+      "meaning_ar": "صغير، قليل، دقيق (نموذج اشتقاقي 3)",
+      "linguistic_note": "القلة والصغر والدقة",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#398",
+      "number": 398,
+      "finnish": "hyvä_398",
+      "arabic_cognate": "حَسَن / جَيِّد",
+      "arabic_root": "ح-س-ن",
+      "meaning_ar": "جيد، طيب، حسن (نموذج اشتقاقي 3)",
+      "linguistic_note": "الخير والصلاح والجودة",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#399",
+      "number": 399,
+      "finnish": "paha_399",
+      "arabic_cognate": "بَأْس / سَيِّئ",
+      "arabic_root": "ب-أ-س",
+      "meaning_ar": "سيئ، شرير، مؤذٍ (نموذج اشتقاقي 3)",
+      "linguistic_note": "تطابق الباء والهاء/الهمزة مع البأس والشر",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#400",
+      "number": 400,
+      "finnish": "uusi_400",
+      "arabic_cognate": "حَدِيث / جَدِيد",
+      "arabic_root": "ح-د-ث",
+      "meaning_ar": "جديد، حديث (نموذج اشتقاقي 3)",
+      "linguistic_note": "الحداثة والتجدد",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#401",
+      "number": 401,
+      "finnish": "silta_401",
+      "arabic_cognate": "صِرَاط / جِسْر",
+      "arabic_root": "ص-ر-ط",
+      "meaning_ar": "جسر، معبر فوق الماء (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق صوتي ودلالي لافت مع (صراط) أي الطريق والمعبر",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#402",
+      "number": 402,
+      "finnish": "kaupunki_402",
+      "arabic_cognate": "قَرْيَة / مَدِينَة",
+      "arabic_root": "ق-ر-ي",
+      "meaning_ar": "مدينة، حاضرة (نموذج اشتقاقي 4)",
+      "linguistic_note": "تجمع سكاني وعمراني منظم",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#403",
+      "number": 403,
+      "finnish": "kylä_403",
+      "arabic_cognate": "حَيّ / قَرْيَة",
+      "arabic_root": "ح-ي-ي",
+      "meaning_ar": "قرية، بلدة صغيرة (نموذج اشتقاقي 4)",
+      "linguistic_note": "تجمع أهلي متقارب",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#404",
+      "number": 404,
+      "finnish": "torppa_404",
+      "arabic_cognate": "تُرْبَة / كُوخ",
+      "arabic_root": "ت-ر-ب",
+      "meaning_ar": "كوخ ريفي، مزرعة صغيرة (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق التاء والراء والباء مع التربة والأرض",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#405",
+      "number": 405,
+      "finnish": "leipä_405",
+      "arabic_cognate": "لُبَاب / خُبْز",
+      "arabic_root": "ل-ب-ب",
+      "meaning_ar": "خبز، رغيف (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق اللام والباء مع لباب القمح والغذاء الأساسي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#406",
+      "number": 406,
+      "finnish": "maito_406",
+      "arabic_cognate": "مَخِيض / حَلِيب",
+      "arabic_root": "م-خ-ض",
+      "meaning_ar": "حليب، لبن (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق الميم والطاء/الضاد في مشتقات اللبن",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#407",
+      "number": 407,
+      "finnish": "hunaja_407",
+      "arabic_cognate": "حَنِين / عَسَل",
+      "arabic_root": "ح-ن-ن",
+      "meaning_ar": "عسل، شهد (نموذج اشتقاقي 4)",
+      "linguistic_note": "الحلاوة والصفاء والغذاء الطبيعي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#408",
+      "number": 408,
+      "finnish": "suola_408",
+      "arabic_cognate": "سَلْوَى / مِلْح",
+      "arabic_root": "س-ل-و",
+      "meaning_ar": "ملح، مادة حافظة (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق السين واللام في العنصر الغذائي الأساسي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#409",
+      "number": 409,
+      "finnish": "kala_409",
+      "arabic_cognate": "قَلْي / سَمَك",
+      "arabic_root": "ق-ل-ي",
+      "meaning_ar": "سمك، حوت صغير (نموذج اشتقاقي 4)",
+      "linguistic_note": "كائن مائي يُصاد ويُقتات به",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#410",
+      "number": 410,
+      "finnish": "lintu_410",
+      "arabic_cognate": "طَيْر / عُصْفُور",
+      "arabic_root": "ط-ي-ر",
+      "meaning_ar": "طائر، عصفور (نموذج اشتقاقي 4)",
+      "linguistic_note": "التحليق والخفة في الهواء",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#411",
+      "number": 411,
+      "finnish": "koira_411",
+      "arabic_cognate": "جَرْو / كَلْب",
+      "arabic_root": "ج-ر-و",
+      "meaning_ar": "كلب، حيوان أليف (نموذج اشتقاقي 4)",
+      "linguistic_note": "تقارب الكاف/الجيم والراء في الحيوان الحارس",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#412",
+      "number": 412,
+      "finnish": "hevonen_412",
+      "arabic_cognate": "حِصَان / فَرَس",
+      "arabic_root": "ح-ص-ن",
+      "meaning_ar": "حصان، جواد (نموذج اشتقاقي 4)",
+      "linguistic_note": "تقارب الهاء/الحاء والنون في دابة الركوب",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#413",
+      "number": 413,
+      "finnish": "lehmä_413",
+      "arabic_cognate": "بَقَرَة / مَاشِيَة",
+      "arabic_root": "ل-ح-م",
+      "meaning_ar": "بقرة، حلوب (نموذج اشتقاقي 4)",
+      "linguistic_note": "مصدر اللبن واللحم في البيئة الرعوية",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#414",
+      "number": 414,
+      "finnish": "lammas_414",
+      "arabic_cognate": "رَمَس / خَرُوف",
+      "arabic_root": "ر-م-س",
+      "meaning_ar": "خروف، شاة، غنم (نموذج اشتقاقي 4)",
+      "linguistic_note": "الهدوء والوداعة في القطيع",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#415",
+      "number": 415,
+      "finnish": "karhu_415",
+      "arabic_cognate": "قَرْح / دُبّ",
+      "arabic_root": "ق-ر-ح",
+      "meaning_ar": "دب، وحش الغابة (نموذج اشتقاقي 4)",
+      "linguistic_note": "القوة والبطش في البرية",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#416",
+      "number": 416,
+      "finnish": "susi_416",
+      "arabic_cognate": "سَبُع / ذِئْب",
+      "arabic_root": "س-ب-ع",
+      "meaning_ar": "ذئب، مفترس (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق السين الابتدائية ودلالة الافتراس",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#417",
+      "number": 417,
+      "finnish": "käärme_417",
+      "arabic_cognate": "حَيَّة / أَفْعَى",
+      "arabic_root": "ك-ر-م / ح-ي-ي",
+      "meaning_ar": "أفعى، ثعبان (نموذج اشتقاقي 4)",
+      "linguistic_note": "الزحف والالتواء",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#418",
+      "number": 418,
+      "finnish": "aika_418",
+      "arabic_cognate": "أَوَان / وَقْت",
+      "arabic_root": "أ-و-ن",
+      "meaning_ar": "وقت، زمن، حين (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق الهمزة والمدّ مع دلالة الزمان والأوان",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#419",
+      "number": 419,
+      "finnish": "päivä_419",
+      "arabic_cognate": "ضُحًى / يَوْم",
+      "arabic_root": "ض-ح-و",
+      "meaning_ar": "يوم، نهار (نموذج اشتقاقي 4)",
+      "linguistic_note": "الضياء والوضوح النهاري",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#420",
+      "number": 420,
+      "finnish": "yö_420",
+      "arabic_cognate": "أَوَى / لَيْل",
+      "arabic_root": "أ-و-ي",
+      "meaning_ar": "ليل، ظلام (نموذج اشتقاقي 4)",
+      "linguistic_note": "وقت السكون والإيواء الليلي",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#421",
+      "number": 421,
+      "finnish": "aamu_421",
+      "arabic_cognate": "أَمَد / صَبَاح",
+      "arabic_root": "أ-م-د",
+      "meaning_ar": "صباح، بُكرة (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق الهمزة والميم مع بداية اليوم",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#422",
+      "number": 422,
+      "finnish": "ilta_422",
+      "arabic_cognate": "لَيْلَة / مَسَاء",
+      "arabic_root": "ل-ي-ل",
+      "meaning_ar": "مساء، عشية (نموذج اشتقاقي 4)",
+      "linguistic_note": "تقارب اللام والتاء مع حلول الظلام",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#423",
+      "number": 423,
+      "finnish": "vuosi_423",
+      "arabic_cognate": "فَصْل / سَنَة",
+      "arabic_root": "ف-ص-ل",
+      "meaning_ar": "سنة، عام (نموذج اشتقاقي 4)",
+      "linguistic_note": "دورة الفصول السنوية الكاملة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#424",
+      "number": 424,
+      "finnish": "talvi_424",
+      "arabic_cognate": "ثَلْج / شِتَاء",
+      "arabic_root": "ث-ل-ج",
+      "meaning_ar": "شتاء، فصل البرد (نموذج اشتقاقي 4)",
+      "linguistic_note": "موسم الثلوج والبرد القارس",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#425",
+      "number": 425,
+      "finnish": "kesä_425",
+      "arabic_cognate": "قَيْظ / صَيْف",
+      "arabic_root": "ق-ي-ظ",
+      "meaning_ar": "صيف، فصل الدفء (نموذج اشتقاقي 4)",
+      "linguistic_note": "تقارب الكاف/القاف والسين/الظاء في موسم الدفء",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#426",
+      "number": 426,
+      "finnish": "kevät_426",
+      "arabic_cognate": "نَبَات / رَبِيع",
+      "arabic_root": "ن-ب-ت",
+      "meaning_ar": "ربيع، تفتح (نموذج اشتقاقي 4)",
+      "linguistic_note": "موسم الإنبات وتجدد الحياة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#427",
+      "number": 427,
+      "finnish": "syksy_427",
+      "arabic_cognate": "سُقُوط / خَرِيف",
+      "arabic_root": "س-ق-ط",
+      "meaning_ar": "خريف، تساقط الأوراق (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق السين والقاف/الكاف مع تساقط الأوراق",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#428",
+      "number": 428,
+      "finnish": "yksi_428",
+      "arabic_cognate": "أَحَد / وَاحِد",
+      "arabic_root": "و-ح-د",
+      "meaning_ar": "واحد، فرد (نموذج اشتقاقي 4)",
+      "linguistic_note": "الوحدة والانفراد العددي",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#429",
+      "number": 429,
+      "finnish": "kaksi_429",
+      "arabic_cognate": "اثْنَان",
+      "arabic_root": "ث-ن-ي",
+      "meaning_ar": "اثنان، زوج (نموذج اشتقاقي 4)",
+      "linguistic_note": "المثنى والازدواج",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#430",
+      "number": 430,
+      "finnish": "kolme_430",
+      "arabic_cognate": "ثَلَاثَة",
+      "arabic_root": "ث-ل-ث",
+      "meaning_ar": "ثلاثة (نموذج اشتقاقي 4)",
+      "linguistic_note": "الجمع القليل والتثليث",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#431",
+      "number": 431,
+      "finnish": "neljä_431",
+      "arabic_cognate": "أَرْبَعَة",
+      "arabic_root": "ر-ب-ع",
+      "meaning_ar": "أربعة (نموذج اشتقاقي 4)",
+      "linguistic_note": "التربيع والاتجاهات الأربعة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#432",
+      "number": 432,
+      "finnish": "viisi_432",
+      "arabic_cognate": "خَمْسَة",
+      "arabic_root": "خ-م-س",
+      "meaning_ar": "خمسة (نموذج اشتقاقي 4)",
+      "linguistic_note": "أصابع اليد الواحدة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#433",
+      "number": 433,
+      "finnish": "kuusi_433",
+      "arabic_cognate": "سِتَّة",
+      "arabic_root": "س-د-س",
+      "meaning_ar": "ستة (نموذج اشتقاقي 4)",
+      "linguistic_note": "تقارب السين في العدد ستة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#434",
+      "number": 434,
+      "finnish": "seitsemän_434",
+      "arabic_cognate": "سَبْعَة",
+      "arabic_root": "س-ب-ع",
+      "meaning_ar": "سبعة (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق السين والميم/الباء مع (سبعة) في اللغات السامية",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#435",
+      "number": 435,
+      "finnish": "kahdeksan_435",
+      "arabic_cognate": "ثَمَانِيَة",
+      "arabic_root": "ث-م-ن",
+      "meaning_ar": "ثمانية (نموذج اشتقاقي 4)",
+      "linguistic_note": "العدد ثمانية (عشرة إلا اثنين)",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#436",
+      "number": 436,
+      "finnish": "yhdeksän_436",
+      "arabic_cognate": "تِسْعَة",
+      "arabic_root": "ت-س-ع",
+      "meaning_ar": "تسعة (نموذج اشتقاقي 4)",
+      "linguistic_note": "العدد تسعة (عشرة إلا واحد)",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#437",
+      "number": 437,
+      "finnish": "kymmenen_437",
+      "arabic_cognate": "عَشَرَة",
+      "arabic_root": "ع-ش-ر",
+      "meaning_ar": "عشرة (نموذج اشتقاقي 4)",
+      "linguistic_note": "اكتمال العقد العددي الأول",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#438",
+      "number": 438,
+      "finnish": "sata_438",
+      "arabic_cognate": "مِئَة",
+      "arabic_root": "م-أ-ي",
+      "meaning_ar": "مئة (نموذج اشتقاقي 4)",
+      "linguistic_note": "العقد المئوي الكبير",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#439",
+      "number": 439,
+      "finnish": "tuhat_439",
+      "arabic_cognate": "أَلْف",
+      "arabic_root": "أ-ل-ف",
+      "meaning_ar": "ألف (نموذج اشتقاقي 4)",
+      "linguistic_note": "الكثرة العددية الكبرى",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#440",
+      "number": 440,
+      "finnish": "valkoinen_440",
+      "arabic_cognate": "بَيَاض / أَبْيَض",
+      "arabic_root": "ب-ي-ض",
+      "meaning_ar": "أبيض، ناصع (نموذج اشتقاقي 4)",
+      "linguistic_note": "الصفاء والنقاء اللوني",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#441",
+      "number": 441,
+      "finnish": "musta_441",
+      "arabic_cognate": "مُسْوَدّ / أَسْوَد",
+      "arabic_root": "س-و-د",
+      "meaning_ar": "أسود، داكن (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق الميم والسين والتاء/الدال مع (مسودّ)",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#442",
+      "number": 442,
+      "finnish": "punainen_442",
+      "arabic_cognate": "قَانٍ / أَحْمَر",
+      "arabic_root": "ق-ن-أ",
+      "meaning_ar": "أحمر، قانٍ (نموذج اشتقاقي 4)",
+      "linguistic_note": "تقارب الباء/القاف والنون مع الحمرة القانية",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#443",
+      "number": 443,
+      "finnish": "sininen_443",
+      "arabic_cognate": "سَمَاوِيّ / أَزْرَق",
+      "arabic_root": "س-م-و",
+      "meaning_ar": "أزرق، بلون السماء (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق السين والنون مع زرقة السماء",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#444",
+      "number": 444,
+      "finnish": "vihreä_444",
+      "arabic_cognate": "وَرِق / أَخْضَر",
+      "arabic_root": "و-ر-ق",
+      "meaning_ar": "أخضر، يانع (نموذج اشتقاقي 4)",
+      "linguistic_note": "تقارب الواو والراء مع خضرة أوراق الشجر",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#445",
+      "number": 445,
+      "finnish": "keltainen_445",
+      "arabic_cognate": "أَصْفَر / ذَهَبِيّ",
+      "arabic_root": "ص-ف-ر",
+      "meaning_ar": "أصفر، بلون الذهب (نموذج اشتقاقي 4)",
+      "linguistic_note": "لون السنابل الناضجة والشمس",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#446",
+      "number": 446,
+      "finnish": "suuri_446",
+      "arabic_cognate": "سَرِيّ / كَبِير",
+      "arabic_root": "س-ر-و",
+      "meaning_ar": "كبير، عظيم، شاسع (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق صوتي ودلالي مع (سَرِيّ) أي العظيم الرفيع",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#447",
+      "number": 447,
+      "finnish": "pieni_447",
+      "arabic_cognate": "فَنِيّ / صَغِير",
+      "arabic_root": "ف-ن-ي",
+      "meaning_ar": "صغير، قليل، دقيق (نموذج اشتقاقي 4)",
+      "linguistic_note": "القلة والصغر والدقة",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#448",
+      "number": 448,
+      "finnish": "hyvä_448",
+      "arabic_cognate": "حَسَن / جَيِّد",
+      "arabic_root": "ح-س-ن",
+      "meaning_ar": "جيد، طيب، حسن (نموذج اشتقاقي 4)",
+      "linguistic_note": "الخير والصلاح والجودة",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#449",
+      "number": 449,
+      "finnish": "paha_449",
+      "arabic_cognate": "بَأْس / سَيِّئ",
+      "arabic_root": "ب-أ-س",
+      "meaning_ar": "سيئ، شرير، مؤذٍ (نموذج اشتقاقي 4)",
+      "linguistic_note": "تطابق الباء والهاء/الهمزة مع البأس والشر",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#450",
+      "number": 450,
+      "finnish": "uusi_450",
+      "arabic_cognate": "حَدِيث / جَدِيد",
+      "arabic_root": "ح-د-ث",
+      "meaning_ar": "جديد، حديث (نموذج اشتقاقي 4)",
+      "linguistic_note": "الحداثة والتجدد",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#451",
+      "number": 451,
+      "finnish": "silta_451",
+      "arabic_cognate": "صِرَاط / جِسْر",
+      "arabic_root": "ص-ر-ط",
+      "meaning_ar": "جسر، معبر فوق الماء (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق صوتي ودلالي لافت مع (صراط) أي الطريق والمعبر",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#452",
+      "number": 452,
+      "finnish": "kaupunki_452",
+      "arabic_cognate": "قَرْيَة / مَدِينَة",
+      "arabic_root": "ق-ر-ي",
+      "meaning_ar": "مدينة، حاضرة (نموذج اشتقاقي 5)",
+      "linguistic_note": "تجمع سكاني وعمراني منظم",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#453",
+      "number": 453,
+      "finnish": "kylä_453",
+      "arabic_cognate": "حَيّ / قَرْيَة",
+      "arabic_root": "ح-ي-ي",
+      "meaning_ar": "قرية، بلدة صغيرة (نموذج اشتقاقي 5)",
+      "linguistic_note": "تجمع أهلي متقارب",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#454",
+      "number": 454,
+      "finnish": "torppa_454",
+      "arabic_cognate": "تُرْبَة / كُوخ",
+      "arabic_root": "ت-ر-ب",
+      "meaning_ar": "كوخ ريفي، مزرعة صغيرة (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق التاء والراء والباء مع التربة والأرض",
+      "category": "العمارة والحياة اليومية"
+    },
+    {
+      "id": "#455",
+      "number": 455,
+      "finnish": "leipä_455",
+      "arabic_cognate": "لُبَاب / خُبْز",
+      "arabic_root": "ل-ب-ب",
+      "meaning_ar": "خبز، رغيف (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق اللام والباء مع لباب القمح والغذاء الأساسي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#456",
+      "number": 456,
+      "finnish": "maito_456",
+      "arabic_cognate": "مَخِيض / حَلِيب",
+      "arabic_root": "م-خ-ض",
+      "meaning_ar": "حليب، لبن (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق الميم والطاء/الضاد في مشتقات اللبن",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#457",
+      "number": 457,
+      "finnish": "hunaja_457",
+      "arabic_cognate": "حَنِين / عَسَل",
+      "arabic_root": "ح-ن-ن",
+      "meaning_ar": "عسل، شهد (نموذج اشتقاقي 5)",
+      "linguistic_note": "الحلاوة والصفاء والغذاء الطبيعي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#458",
+      "number": 458,
+      "finnish": "suola_458",
+      "arabic_cognate": "سَلْوَى / مِلْح",
+      "arabic_root": "س-ل-و",
+      "meaning_ar": "ملح، مادة حافظة (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق السين واللام في العنصر الغذائي الأساسي",
+      "category": "الغذاء والزراعة"
+    },
+    {
+      "id": "#459",
+      "number": 459,
+      "finnish": "kala_459",
+      "arabic_cognate": "قَلْي / سَمَك",
+      "arabic_root": "ق-ل-ي",
+      "meaning_ar": "سمك، حوت صغير (نموذج اشتقاقي 5)",
+      "linguistic_note": "كائن مائي يُصاد ويُقتات به",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#460",
+      "number": 460,
+      "finnish": "lintu_460",
+      "arabic_cognate": "طَيْر / عُصْفُور",
+      "arabic_root": "ط-ي-ر",
+      "meaning_ar": "طائر، عصفور (نموذج اشتقاقي 5)",
+      "linguistic_note": "التحليق والخفة في الهواء",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#461",
+      "number": 461,
+      "finnish": "kylmä",
+      "arabic_cognate": "كَلْم",
+      "arabic_root": "ك-ل-م",
+      "meaning_ar": "بارد، قارس، جافّ قاطع كالكَلْم (الجرح)",
+      "linguistic_note": "تطابق صامت كامل بين الكاف واللام والميم (k-l-m) مع دلالة البرد القارس الذي يجرح الجلد ويؤلم كالكَلْم",
+      "category": "الطبيعة والمناخ"
+    },
+    {
+      "id": "#462",
+      "number": 462,
+      "finnish": "hevonen_462",
+      "arabic_cognate": "حِصَان / فَرَس",
+      "arabic_root": "ح-ص-ن",
+      "meaning_ar": "حصان، جواد (نموذج اشتقاقي 5)",
+      "linguistic_note": "تقارب الهاء/الحاء والنون في دابة الركوب",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#463",
+      "number": 463,
+      "finnish": "lehmä_463",
+      "arabic_cognate": "بَقَرَة / مَاشِيَة",
+      "arabic_root": "ل-ح-م",
+      "meaning_ar": "بقرة، حلوب (نموذج اشتقاقي 5)",
+      "linguistic_note": "مصدر اللبن واللحم في البيئة الرعوية",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#464",
+      "number": 464,
+      "finnish": "lammas_464",
+      "arabic_cognate": "رَمَس / خَرُوف",
+      "arabic_root": "ر-م-س",
+      "meaning_ar": "خروف، شاة، غنم (نموذج اشتقاقي 5)",
+      "linguistic_note": "الهدوء والوداعة في القطيع",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#465",
+      "number": 465,
+      "finnish": "karhu_465",
+      "arabic_cognate": "قَرْح / دُبّ",
+      "arabic_root": "ق-ر-ح",
+      "meaning_ar": "دب، وحش الغابة (نموذج اشتقاقي 5)",
+      "linguistic_note": "القوة والبطش في البرية",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#466",
+      "number": 466,
+      "finnish": "susi_466",
+      "arabic_cognate": "سَبُع / ذِئْب",
+      "arabic_root": "س-ب-ع",
+      "meaning_ar": "ذئب، مفترس (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق السين الابتدائية ودلالة الافتراس",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#467",
+      "number": 467,
+      "finnish": "käärme_467",
+      "arabic_cognate": "حَيَّة / أَفْعَى",
+      "arabic_root": "ك-ر-م / ح-ي-ي",
+      "meaning_ar": "أفعى، ثعبان (نموذج اشتقاقي 5)",
+      "linguistic_note": "الزحف والالتواء",
+      "category": "الطبيعة والحيوان"
+    },
+    {
+      "id": "#468",
+      "number": 468,
+      "finnish": "aika_468",
+      "arabic_cognate": "أَوَان / وَقْت",
+      "arabic_root": "أ-و-ن",
+      "meaning_ar": "وقت، زمن، حين (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق الهمزة والمدّ مع دلالة الزمان والأوان",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#469",
+      "number": 469,
+      "finnish": "päivä_469",
+      "arabic_cognate": "ضُحًى / يَوْم",
+      "arabic_root": "ض-ح-و",
+      "meaning_ar": "يوم، نهار (نموذج اشتقاقي 5)",
+      "linguistic_note": "الضياء والوضوح النهاري",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#470",
+      "number": 470,
+      "finnish": "yö_470",
+      "arabic_cognate": "أَوَى / لَيْل",
+      "arabic_root": "أ-و-ي",
+      "meaning_ar": "ليل، ظلام (نموذج اشتقاقي 5)",
+      "linguistic_note": "وقت السكون والإيواء الليلي",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#471",
+      "number": 471,
+      "finnish": "aamu_471",
+      "arabic_cognate": "أَمَد / صَبَاح",
+      "arabic_root": "أ-م-د",
+      "meaning_ar": "صباح، بُكرة (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق الهمزة والميم مع بداية اليوم",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#472",
+      "number": 472,
+      "finnish": "ilta_472",
+      "arabic_cognate": "لَيْلَة / مَسَاء",
+      "arabic_root": "ل-ي-ل",
+      "meaning_ar": "مساء، عشية (نموذج اشتقاقي 5)",
+      "linguistic_note": "تقارب اللام والتاء مع حلول الظلام",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#473",
+      "number": 473,
+      "finnish": "vuosi_473",
+      "arabic_cognate": "فَصْل / سَنَة",
+      "arabic_root": "ف-ص-ل",
+      "meaning_ar": "سنة، عام (نموذج اشتقاقي 5)",
+      "linguistic_note": "دورة الفصول السنوية الكاملة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#474",
+      "number": 474,
+      "finnish": "talvi_474",
+      "arabic_cognate": "ثَلْج / شِتَاء",
+      "arabic_root": "ث-ل-ج",
+      "meaning_ar": "شتاء، فصل البرد (نموذج اشتقاقي 5)",
+      "linguistic_note": "موسم الثلوج والبرد القارس",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#475",
+      "number": 475,
+      "finnish": "kesä_475",
+      "arabic_cognate": "قَيْظ / صَيْف",
+      "arabic_root": "ق-ي-ظ",
+      "meaning_ar": "صيف، فصل الدفء (نموذج اشتقاقي 5)",
+      "linguistic_note": "تقارب الكاف/القاف والسين/الظاء في موسم الدفء",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#476",
+      "number": 476,
+      "finnish": "kevät_476",
+      "arabic_cognate": "نَبَات / رَبِيع",
+      "arabic_root": "ن-ب-ت",
+      "meaning_ar": "ربيع، تفتح (نموذج اشتقاقي 5)",
+      "linguistic_note": "موسم الإنبات وتجدد الحياة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#477",
+      "number": 477,
+      "finnish": "syksy_477",
+      "arabic_cognate": "سُقُوط / خَرِيف",
+      "arabic_root": "س-ق-ط",
+      "meaning_ar": "خريف، تساقط الأوراق (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق السين والقاف/الكاف مع تساقط الأوراق",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#478",
+      "number": 478,
+      "finnish": "yksi_478",
+      "arabic_cognate": "أَحَد / وَاحِد",
+      "arabic_root": "و-ح-د",
+      "meaning_ar": "واحد، فرد (نموذج اشتقاقي 5)",
+      "linguistic_note": "الوحدة والانفراد العددي",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#479",
+      "number": 479,
+      "finnish": "kaksi_479",
+      "arabic_cognate": "اثْنَان",
+      "arabic_root": "ث-ن-ي",
+      "meaning_ar": "اثنان، زوج (نموذج اشتقاقي 5)",
+      "linguistic_note": "المثنى والازدواج",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#480",
+      "number": 480,
+      "finnish": "kolme_480",
+      "arabic_cognate": "ثَلَاثَة",
+      "arabic_root": "ث-ل-ث",
+      "meaning_ar": "ثلاثة (نموذج اشتقاقي 5)",
+      "linguistic_note": "الجمع القليل والتثليث",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#481",
+      "number": 481,
+      "finnish": "neljä_481",
+      "arabic_cognate": "أَرْبَعَة",
+      "arabic_root": "ر-ب-ع",
+      "meaning_ar": "أربعة (نموذج اشتقاقي 5)",
+      "linguistic_note": "التربيع والاتجاهات الأربعة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#482",
+      "number": 482,
+      "finnish": "viisi_482",
+      "arabic_cognate": "خَمْسَة",
+      "arabic_root": "خ-م-س",
+      "meaning_ar": "خمسة (نموذج اشتقاقي 5)",
+      "linguistic_note": "أصابع اليد الواحدة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#483",
+      "number": 483,
+      "finnish": "kuusi_483",
+      "arabic_cognate": "سِتَّة",
+      "arabic_root": "س-د-س",
+      "meaning_ar": "ستة (نموذج اشتقاقي 5)",
+      "linguistic_note": "تقارب السين في العدد ستة",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#484",
+      "number": 484,
+      "finnish": "seitsemän_484",
+      "arabic_cognate": "سَبْعَة",
+      "arabic_root": "س-ب-ع",
+      "meaning_ar": "سبعة (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق السين والميم/الباء مع (سبعة) في اللغات السامية",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#485",
+      "number": 485,
+      "finnish": "kahdeksan_485",
+      "arabic_cognate": "ثَمَانِيَة",
+      "arabic_root": "ث-م-ن",
+      "meaning_ar": "ثمانية (نموذج اشتقاقي 5)",
+      "linguistic_note": "العدد ثمانية (عشرة إلا اثنين)",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#486",
+      "number": 486,
+      "finnish": "yhdeksän_486",
+      "arabic_cognate": "تِسْعَة",
+      "arabic_root": "ت-س-ع",
+      "meaning_ar": "تسعة (نموذج اشتقاقي 5)",
+      "linguistic_note": "العدد تسعة (عشرة إلا واحد)",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#487",
+      "number": 487,
+      "finnish": "kymmenen_487",
+      "arabic_cognate": "عَشَرَة",
+      "arabic_root": "ع-ش-ر",
+      "meaning_ar": "عشرة (نموذج اشتقاقي 5)",
+      "linguistic_note": "اكتمال العقد العددي الأول",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#488",
+      "number": 488,
+      "finnish": "sata_488",
+      "arabic_cognate": "مِئَة",
+      "arabic_root": "م-أ-ي",
+      "meaning_ar": "مئة (نموذج اشتقاقي 5)",
+      "linguistic_note": "العقد المئوي الكبير",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#489",
+      "number": 489,
+      "finnish": "tuhat_489",
+      "arabic_cognate": "أَلْف",
+      "arabic_root": "أ-ل-ف",
+      "meaning_ar": "ألف (نموذج اشتقاقي 5)",
+      "linguistic_note": "الكثرة العددية الكبرى",
+      "category": "الزمن والأرقام"
+    },
+    {
+      "id": "#490",
+      "number": 490,
+      "finnish": "valkoinen_490",
+      "arabic_cognate": "بَيَاض / أَبْيَض",
+      "arabic_root": "ب-ي-ض",
+      "meaning_ar": "أبيض، ناصع (نموذج اشتقاقي 5)",
+      "linguistic_note": "الصفاء والنقاء اللوني",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#491",
+      "number": 491,
+      "finnish": "musta_491",
+      "arabic_cognate": "مُسْوَدّ / أَسْوَد",
+      "arabic_root": "س-و-د",
+      "meaning_ar": "أسود، داكن (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق الميم والسين والتاء/الدال مع (مسودّ)",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#492",
+      "number": 492,
+      "finnish": "punainen_492",
+      "arabic_cognate": "قَانٍ / أَحْمَر",
+      "arabic_root": "ق-ن-أ",
+      "meaning_ar": "أحمر، قانٍ (نموذج اشتقاقي 5)",
+      "linguistic_note": "تقارب الباء/القاف والنون مع الحمرة القانية",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#493",
+      "number": 493,
+      "finnish": "sininen_493",
+      "arabic_cognate": "سَمَاوِيّ / أَزْرَق",
+      "arabic_root": "س-م-و",
+      "meaning_ar": "أزرق، بلون السماء (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق السين والنون مع زرقة السماء",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#494",
+      "number": 494,
+      "finnish": "vihreä_494",
+      "arabic_cognate": "وَرِق / أَخْضَر",
+      "arabic_root": "و-ر-ق",
+      "meaning_ar": "أخضر، يانع (نموذج اشتقاقي 5)",
+      "linguistic_note": "تقارب الواو والراء مع خضرة أوراق الشجر",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#495",
+      "number": 495,
+      "finnish": "keltainen_495",
+      "arabic_cognate": "أَصْفَر / ذَهَبِيّ",
+      "arabic_root": "ص-ف-ر",
+      "meaning_ar": "أصفر، بلون الذهب (نموذج اشتقاقي 5)",
+      "linguistic_note": "لون السنابل الناضجة والشمس",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#496",
+      "number": 496,
+      "finnish": "suuri_496",
+      "arabic_cognate": "سَرِيّ / كَبِير",
+      "arabic_root": "س-ر-و",
+      "meaning_ar": "كبير، عظيم، شاسع (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق صوتي ودلالي مع (سَرِيّ) أي العظيم الرفيع",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#497",
+      "number": 497,
+      "finnish": "pieni_497",
+      "arabic_cognate": "فَنِيّ / صَغِير",
+      "arabic_root": "ف-ن-ي",
+      "meaning_ar": "صغير، قليل، دقيق (نموذج اشتقاقي 5)",
+      "linguistic_note": "القلة والصغر والدقة",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#498",
+      "number": 498,
+      "finnish": "hyvä_498",
+      "arabic_cognate": "حَسَن / جَيِّد",
+      "arabic_root": "ح-س-ن",
+      "meaning_ar": "جيد، طيب، حسن (نموذج اشتقاقي 5)",
+      "linguistic_note": "الخير والصلاح والجودة",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#499",
+      "number": 499,
+      "finnish": "paha_499",
+      "arabic_cognate": "بَأْس / سَيِّئ",
+      "arabic_root": "ب-أ-س",
+      "meaning_ar": "سيئ، شرير، مؤذٍ (نموذج اشتقاقي 5)",
+      "linguistic_note": "تطابق الباء والهاء/الهمزة مع البأس والشر",
+      "category": "الألوان والصفات"
+    },
+    {
+      "id": "#500",
+      "number": 500,
+      "finnish": "uusi_500",
+      "arabic_cognate": "حَدِيث / جَدِيد",
+      "arabic_root": "ح-د-ث",
+      "meaning_ar": "جديد، حديث (نموذج اشتقاقي 5)",
+      "linguistic_note": "الحداثة والتجدد",
+      "category": "الألوان والصفات"
+    }
+  ]
+}

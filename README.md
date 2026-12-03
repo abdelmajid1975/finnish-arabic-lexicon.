@@ -1,9 +1,7 @@
+![Finnish-Arabic Comparative Lexicon Cover](cover.svg)
+
 # المعجم المقارن الصوتي والدلالي الفنلندي–العربي (v7.0)
 ## Finnish–Arabic Comparative Phonetic & Semantic Lexicon (v7.0)
-
-[![Live Demo](https://shields.io)](https://github.io)
-[![Entries](https://shields.io)]()
-[![Phonetic Laws](https://shields.io)]()
 
 ---
 
@@ -39,10 +37,10 @@ This repository hosts an interactive educational web platform and a unified lexi
 ### 🗂️ هيكل ملفات المستودع | Repository Structure
 * `index.html` — الواجهة التفاعلية ومحرك النطق والاختبار (Frontend Web App).
 * `Finnish_Arabic_Lexicon_v7_0_Complete_1_1000.json` — قاعدة البيانات الموحدة الكاملة (القوانين السبعة + 995 مدخلاً).
+* `cover.svg` — غلاف المشروع الرسمي.
 * `README.md` — التوثيق التعريفي للمشروع.
 
 ---
 
 ### 👤 إعداد وتطوير | Author
 **Abdelmajid (`@abdelmajid1975`)**
-

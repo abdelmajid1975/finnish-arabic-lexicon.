@@ -623,24 +623,21 @@ function extractArray(data) {
 async function initDatabase() {
   const statusEl = document.getElementById("dbStatus");
   try {
-    const [res1, res2, res3] = await Promise.all([
-  fetch("Finnish_Arabic_Lexicon_v2_5_Database.json").then(r => r.ok ? r.json() : []),
-  fetch("Finnish_Arabic_Lexicon_v5_0_Expansion_251_500.json").then(r => r.ok ? r.json() : []),
-  fetch("Finnish_Arabic_Lexicon_v6_0_Expansion_501_750.json").then(r => r.ok ? r.json() : [])
-]);
+    const res = await fetch("Finnish_Arabic_Lexicon_v7_0_Complete_1_1000.json").then(r => {
+      if (!r.ok) throw new Error("Failed to load v7.0 lexicon");
+      return r.json();
+    });
 
-const arr1 = extractArray(res1).map((item, idx) => normalizeEntry(item, idx + 1, "BASE"));
-const arr2 = extractArray(res2).map((item, idx) => normalizeEntry(item, 251 + idx, "EXP"));
-const arr3 = extractArray(res3).map((item, idx) => normalizeEntry(item, 501 + idx, "EXP2"));
+    const rawList = extractArray(res);
+    allEntries = rawList.map((item, idx) => normalizeEntry(item, idx)).sort((a, b) => a.numId - b.numId);
 
-allEntries = [...arr1, ...arr2, ...arr3].sort((a, b) => a.numId - b.numId);
+    const baseCount = allEntries.filter(e => e.numId <= 250).length;
+    const expCount = allEntries.filter(e => e.numId > 250).length;
 
-document.getElementById("baseCountPill").textContent = `الأساسية: ${arr1.length}`;
-document.getElementById("expCountPill").textContent = `التوسعة: ${arr2.length + arr3.length}`;
-
-    document.getElementById("tabLexicon").textContent = `2. المعجم الناطق (${allEntries.length} مدخلاً)`;
-
-    statusEl.textContent = `✅ تم تحميل ودمج قاعدة البيانات الكاملة (${allEntries.length} مدخلاً)`;
+    document.getElementById("baseCountPill").textContent = `القاعدة الأساسية: ${baseCount}`;
+    document.getElementById("expCountPill").textContent = `التوسعة: ${expCount}`;
+    document.getElementById("tabLexicon").textContent = `2. المعجم الناطق (${allEntries.length})`;
+    statusEl.textContent = `✅ تم تحميل المعجم الكامل بنجاح (${allEntries.length} مدخلاً)`;
 
     populateCategories();
     applyFilters();
@@ -648,10 +645,12 @@ document.getElementById("expCountPill").textContent = `التوسعة: ${arr2.le
   } catch (err) {
     statusEl.style.background = "#fee2e2";
     statusEl.style.color = "#991b1b";
-    statusEl.textContent = "⚠️ تعذر تحميل ملفات JSON. تأكد من وجودهما في نفس مجلد المستودع.";
+    statusEl.textContent = "⚠️ تعذر تحميل ملف المعجم الموحد v7.0 من المستودع.";
     console.error(err);
   }
 }
+
+
 
 function populateCategories() {
   const sel = document.getElementById("categoryFilter");

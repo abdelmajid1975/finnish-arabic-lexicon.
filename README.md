@@ -1,7 +1,15 @@
-![Finnish-Arabic Comparative Lexicon Cover](cover.svg)
+
+<div align="center">
 
 # المعجم المقارن الصوتي والدلالي الفنلندي–العربي (v7.0)
-## Finnish–Arabic Comparative Phonetic & Semantic Lexicon (v7.0)
+### Finnish–Arabic Comparative Phonetic & Semantic Lexicon (v7.0)
+
+[![Platform](https://shields.io)](https://github.io)
+[![Entries](https://shields.io)](https://github.io)
+[![Phonetic Laws](https://shields.io)](https://github.io)
+[![Audio](https://shields.io)](https://github.io)
+
+</div>
 
 ---
 
@@ -34,11 +42,16 @@ This repository hosts an interactive educational web platform and a unified lexi
 
 ---
 
+### 📚 الأساس النظري والمنهجية الصوتية المقارنة | Theoretical Framework & Methodology
+تستند **القوانين الصوتية السبعة** المعتمدة في هذا المعجم إلى تحليل الفروق البنيوية بين النظامين الصوتيين العربي والفنلندي، وتتسق نتائجها التطبيقية مع ما توصلت إليه الدراسات اللسانية المقارنة الحديثة—وفي مقدمتها دراسة الدكتور مالك الوديع *(Al Wadie, 2016)* حول الفونولوجيا المقارنة بين العربية والفنلندية:
+* **Al Wadie, Malek (2016).** *A brief overview of the Arabic and Finnish Language in the field of phonology.* Alsun Journal (مجلة الألسن), King Saud University. [رابط الدراسة | View Article](https://ekb.eg)
+
+---
+
 ### 🗂️ هيكل ملفات المستودع | Repository Structure
 * `index.html` — الواجهة التفاعلية ومحرك النطق والاختبار (Frontend Web App).
 * `Finnish_Arabic_Lexicon_v7_0_Complete_1_1000.json` — قاعدة البيانات الموحدة الكاملة (القوانين السبعة + 995 مدخلاً).
-* `cover.svg` — غلاف المشروع الرسمي.
-* `README.md` — التوثيق التعريفي للمشروع.
+* `README.md` — التوثيق التعريفي والمنهجي للمشروع.
 
 ---
 

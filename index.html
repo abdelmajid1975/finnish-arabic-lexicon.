@@ -280,12 +280,17 @@ async function initApp() {
     allLaws = Array.isArray(data.phonetic_laws) ? data.phonetic_laws : [];
     allEntries = (Array.isArray(data.entries) ? data.entries : []).map((item, idx) => {
       const numId = parseInt(String(item.id || idx + 1).replace(/\D/g, ""), 10) || (idx + 1);
-            return {
+                  const rawCognate = String(item.arabic_cognate || "").trim();
+      const rawMeaning = String(item.meaning_ar || "").trim();
+      const rawRoot = String(item.arabic_root || "").replace(/^\(|\)$/g, "").trim();
+      const extraDetails = [rawMeaning, rawRoot].filter(Boolean).join(" — ");
+
+      return {
         id: item.id || ("#" + String(numId).padStart(3, "0")),
         numId,
         fi: cleanFinnish(item.finnish),
-        ar: String(item.arabic || item.meaning_ar || item.arabic_cognate || "").trim(),
-        translit: String(item.arabic_translit || item.arabic_root || "").trim(),
+        ar: String(item.arabic || rawCognate || rawMeaning || "").trim(),
+        translit: String(item.arabic_translit || extraDetails || "").trim(),
         en: String(item.english || item.linguistic_note || "").trim(),
         domain: String(item.domain || item.category || "General").trim(),
         laws: Array.isArray(item.applied_laws) ? item.applied_laws : []

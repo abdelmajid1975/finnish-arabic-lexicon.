@@ -258,12 +258,16 @@ function checkQuizAnswer(selectedId) {
   if (quizAnswered || !quizCurrent) return;
   quizAnswered = true; quizTotal++;
   const fb = document.getElementById("quizFeedback");
-  if (selectedId === quizCurrent.numId) {
+    if (selectedId === quizCurrent.numId) {
     quizScore++; fb.style.color = "#15803d";
-    fb.textContent = uiLang === "ar" ? `✅ إجابة صحيحة! ${quizCurrent.fi} = ${quizCurrent.ar}` : `✅ Correct! ${quizCurrent.fi} = ${quizCurrent.ar}`;
+    fb.textContent = uiLang === "ar"
+      ? `✅ إجابة صحيحة! ${quizCurrent.fi} = ${quizCurrent.ar} (${quizCurrent.translit})`
+      : `✅ Correct! ${quizCurrent.fi} = ${quizCurrent.ar} (${quizCurrent.translit})`;
   } else {
     fb.style.color = "#b91c1c";
-    fb.textContent = uiLang === "ar" ? `❌ خطأ. الإجابة الصحيحة: ${quizCurrent.ar} (${quizCurrent.translit})` : `❌ Incorrect. Answer: ${quizCurrent.ar} (${quizCurrent.translit})`;
+    fb.textContent = uiLang === "ar"
+      ? `❌ خطأ. الإجابة الصحيحة: ${quizCurrent.ar} (${quizCurrent.translit})`
+      : `❌ Incorrect. Correct answer: ${quizCurrent.ar} (${quizCurrent.translit})`;
   }
   document.getElementById("quizScore").textContent = `${quizScore} / ${quizTotal}`;
   document.getElementById("nextQBtn").style.display = "block";

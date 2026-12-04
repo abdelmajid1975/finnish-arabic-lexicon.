@@ -588,11 +588,12 @@ function normalizeEntry(item, fallbackIndex, sourceBatch) {
   let numId = parseInt(String(rawId).replace(/\D/g, ""), 10) || fallbackIndex;
   let formattedId = "#" + String(numId).padStart(3, "0");
 
-  let fi = cleanFinnishWord(item.finnish || item.fi || item.word || item.term || "", numId);
-  let ar = (item.arabic || item.ar || item.meaning || item.arabic_equivalent || "").trim();
-  let root = (item.root || item.arabic_root || item.trilateral_root || "").trim();
-  let note = (item.note || item.notes || item.phonetic_note || item.semantic_note || item.explanation || "").trim();
-  let rawCat = (item.category || item.domain || item.semantic_field || "عام").trim();
+    let fi = cleanFinnishWord(item.finnish || item.fi || item.word || "", numId);
+  let ar = String(item.arabic || item.ar || "").trim();
+  let en = String(item.english || item.en || "").trim();
+  let translit = String(item.arabic_translit || "").trim();
+  let laws = Array.isArray(item.applied_laws) ? item.applied_laws : [];
+  let rawCat = String(item.domain || item.category || "عام").trim();
   let normCat = categoryMap[rawCat] || rawCat;
 
   return {
@@ -600,12 +601,14 @@ function normalizeEntry(item, fallbackIndex, sourceBatch) {
     formattedId,
     fi,
     ar,
-    root,
-    note,
+    en,
+    translit,
+    root: translit,
+    note: en ? `${en}${laws.length ? " | قوانين: " + laws.join(", ") : ""}` : "",
     category: normCat,
     batch: numId <= 250 ? "BASE" : "EXP"
   };
-}
+
 
 function extractArray(data) {
   if (Array.isArray(data)) return data;

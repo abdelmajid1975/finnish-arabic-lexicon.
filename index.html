@@ -556,7 +556,7 @@
 let allEntries = [];
 let filteredEntries = [];
 let visibleLimit = 40;
-let currentLang = 'ar';
+let currentLang = "ar";
 let quizCurrent = null;
 let quizScore = 0;
 let quizTotal = 0;
@@ -568,6 +568,7 @@ const categoryMap = {
   "Human Body & Health": "جسم الإنسان والصحة",
   "Family & Society": "الأسرة والمجتمع",
   "Home & Tools": "المنزل والأدوات",
+  "Household & Clothing": "المنزل والملابس",
   "Time & Weather": "الزمن والطقس",
   "Actions & Motion": "الأفعال والحركة",
   "Qualities & Colors": "الصفات والألوان",
@@ -578,17 +579,16 @@ const categoryMap = {
 function cleanFinnishWord(raw, idNum) {
   if (!raw) return "";
   let w = String(raw).trim();
-  // Remove trailing _309 or _001 style suffixes
   w = w.replace(/_\d+$/, "");
   return w;
 }
 
-function normalizeEntry(item, fallbackIndex, sourceBatch) {
-  let rawId = item.id || item.entry_id || item.number || fallbackIndex;
-  let numId = parseInt(String(rawId).replace(/\D/g, ""), 10) || fallbackIndex;
+function normalizeEntry(item, fallbackIndex) {
+  let rawId = item.id || item.entry_id || item.number || (fallbackIndex + 1);
+  let numId = parseInt(String(rawId).replace(/\D/g, ""), 10) || (fallbackIndex + 1);
   let formattedId = "#" + String(numId).padStart(3, "0");
 
-    let fi = cleanFinnishWord(item.finnish || item.fi || item.word || "", numId);
+  let fi = cleanFinnishWord(item.finnish || item.fi || item.word || "", numId);
   let ar = String(item.arabic || item.ar || "").trim();
   let en = String(item.english || item.en || "").trim();
   let translit = String(item.arabic_translit || "").trim();
@@ -603,24 +603,208 @@ function normalizeEntry(item, fallbackIndex, sourceBatch) {
     ar,
     en,
     translit,
-    root: translit,
-    note: en ? `${en}${laws.length ? " | قوانين: " + laws.join(", ") : ""}` : "",
+    laws,
     category: normCat,
     batch: numId <= 250 ? "BASE" : "EXP"
   };
-
+}
 
 function extractArray(data) {
   if (Array.isArray(data)) return data;
   if (data && Array.isArray(data.entries)) return data.entries;
   if (data && Array.isArray(data.lexicon)) return data.lexicon;
   if (data && Array.isArray(data.data)) return data.data;
-  if (data && typeof data === "object") {
-    for (let k of Object.keys(data)) {
-      if (Array.isArray(data[k])) return data[k];
+  return [];
+}
+
+function speakText(text, lang) {
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = lang;
+  const rateEl = document.getElementById("speechRate");
+  u.rate = rateEl ? parseFloat(rateEl.value) || 0.9 : 0.9;
+  window.speechSynthesis.speak(u);
+}
+
+function speakDual(fiWord, arWord) {
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const rateEl = document.getElementById("speechRate");
+  const rate = rateEl ? parseFloat(rateEl.value) || 0.9 : 0.9;
+
+  const uFi = new SpeechSynthesisUtterance(fiWord);
+  uFi.lang = "fi-FI";
+  uFi.rate = rate;
+
+  const uAr = new SpeechSynthesisUtterance(arWord);
+  uAr.lang = "ar-SA";
+  uAr.rate = rate;
+
+  uFi.onend = () => {
+    setTimeout(() => window.speechSynthesis.speak(uAr), 250);
+  };
+  window.speechSynthesis.speak(uFi);
+}
+
+function testDualAudio() {
+  speakDual("kahvi", "قهوة");
+}
+function switchTab(tabName) {
+  document.querySelectorAll(".section-panel").forEach(p => {
+    p.style.display = "none";
+    p.classList.remove("active");
+  });
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+
+  const targetPanel = document.getElementById("panel-" + tabName);
+  if (targetPanel) {
+    targetPanel.style.display = "block";
+    targetPanel.classList.add("active");
+  }
+  const activeBtn = document.querySelector(`[onclick*="switchTab('${tabName}')"]`);
+  if (activeBtn) activeBtn.classList.add("active");
+}
+
+function toggleLanguage() {
+  currentLang = currentLang === "ar" ? "en" : "ar";
+  const btn = document.getElementById("langToggleBtn");
+  if (btn) btn.textContent = currentLang === "ar" ? "English 🌐" : "العربية 🌐";
+  renderEntries();
+}
+
+function populateCategories() {
+  const sel = document.getElementById("categoryFilter");
+  if (!sel) return;
+  const cats = [...new Set(allEntries.map(e => e.category).filter(Boolean))];
+  sel.innerHTML = `<option value="ALL">جميع المجالات الدلالية (${cats.length})</option>`;
+  cats.forEach(c => {
+    const opt = document.createElement("option");
+    opt.value = c;
+    opt.textContent = c;
+    sel.appendChild(opt);
+  });
+}
+
+function applyFilters() {
+  const searchInput = document.getElementById("searchInput");
+  const catSel = document.getElementById("categoryFilter");
+  const batchSel = document.getElementById("batchFilter");
+
+  const q = searchInput ? searchInput.value.trim().toLowerCase() : "";
+  const cat = catSel ? catSel.value : "ALL";
+  const batch = batchSel ? batchSel.value : "ALL";
+
+  filteredEntries = allEntries.filter(item => {
+    const matchQ = !q ||
+      item.fi.toLowerCase().includes(q) ||
+      item.ar.includes(q) ||
+      item.en.toLowerCase().includes(q) ||
+      item.translit.toLowerCase().includes(q) ||
+      item.formattedId.toLowerCase().includes(q);
+    const matchCat = cat === "ALL" || item.category === cat;
+    const matchBatch = batch === "ALL" || item.batch === batch;
+    return matchQ && matchCat && matchBatch;
+  });
+
+  visibleLimit = 40;
+  renderEntries();
+}
+
+function loadMoreEntries() {
+  visibleLimit += 40;
+  renderEntries();
+}
+
+function renderEntries() {
+  const grid = document.getElementById("lexiconGrid");
+  const countEl = document.getElementById("filteredCount");
+  const loadMoreBtn = document.getElementById("loadMoreBtn");
+  if (!grid) return;
+
+  if (countEl) countEl.textContent = filteredEntries.length;
+  const slice = filteredEntries.slice(0, visibleLimit);
+
+  grid.innerHTML = slice.map(item => `
+    <div class="entry-card" style="background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px;margin-bottom:10px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+        <span style="font-size:0.8rem;color:#64748b;font-weight:bold;">${item.formattedId} • ${item.category}</span>
+        ${item.laws.length ? `<span style="font-size:0.75rem;background:#eff6ff;color:#1d4ed8;padding:2px 8px;border-radius:99px;">قانون ${item.laws.join(", ")}</span>` : ""}
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+        <div>
+          <div style="font-size:1.25rem;font-weight:800;color:#0f172a;">${item.fi}</div>
+          <div style="font-size:1.1rem;font-weight:700;color:#0369a1;">${item.ar} <span style="font-size:0.85rem;color:#64748b;">(${item.translit})</span></div>
+          ${item.en ? `<div style="font-size:0.85rem;color:#475569;">${item.en}</div>` : ""}
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <button onclick="speakDual('${item.fi.replace(/'/g, "\\'")}', '${item.ar.replace(/'/g, "\\'")}')" style="padding:6px 10px;border-radius:8px;border:none;background:#0f172a;color:#fff;cursor:pointer;">🔊 مزدوج</button>
+          <button onclick="speakText('${item.fi.replace(/'/g, "\\'")}', 'fi-FI')" style="padding:5px 10px;border-radius:8px;border:1px solid #cbd5e1;background:#f8fafc;cursor:pointer;">🇫🇮 فنلندي</button>
+        </div>
+      </div>
+    </div>
+  `).join("");
+
+  if (loadMoreBtn) {
+    loadMoreBtn.style.display = visibleLimit < filteredEntries.length ? "block" : "none";
+  }
+}
+function playCurrentQuizWord() {
+  if (quizCurrent) speakText(quizCurrent.fi, "fi-FI");
+}
+
+function nextQuestion() {
+  if (allEntries.length < 4) return;
+  quizAnswered = false;
+  const feedback = document.getElementById("quizFeedback");
+  const nextBtn = document.getElementById("nextQBtn");
+  const optionsBox = document.getElementById("quizOptions");
+  const promptEl = document.getElementById("quizPrompt");
+
+  if (feedback) feedback.innerHTML = "";
+  if (nextBtn) nextBtn.style.display = "none";
+
+  const correct = allEntries[Math.floor(Math.random() * allEntries.length)];
+  quizCurrent = correct;
+
+  const choices = [correct];
+  while (choices.length < 4) {
+    const candidate = allEntries[Math.floor(Math.random() * allEntries.length)];
+    if (!choices.some(c => c.numId === candidate.numId)) {
+      choices.push(candidate);
     }
   }
-  return [];
+  choices.sort(() => Math.random() - 0.5);
+
+  if (promptEl) promptEl.textContent = `استمع إلى الكلمة الفنلندية (${correct.fi}) واختر مقابلها العربي:`;
+  if (optionsBox) {
+    optionsBox.innerHTML = choices.map(c => `
+      <button onclick="checkQuizAnswer(${c.numId})" style="display:block;width:100%;text-align:right;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #cbd5e1;background:#fff;font-size:1rem;cursor:pointer;">
+        ${c.ar} <span style="color:#64748b;font-size:0.85rem;">(${c.translit})</span>
+      </button>
+    `).join("");
+  }
+}
+
+function checkQuizAnswer(selectedId) {
+  if (quizAnswered || !quizCurrent) return;
+  quizAnswered = true;
+  quizTotal++;
+
+  const feedback = document.getElementById("quizFeedback");
+  const scoreEl = document.getElementById("quizScore");
+  const nextBtn = document.getElementById("nextQBtn");
+
+  if (selectedId === quizCurrent.numId) {
+    quizScore++;
+    if (feedback) feedback.innerHTML = `<div style="color:#15803d;font-weight:bold;margin-top:8px;">✅ إجابة صحيحة! ${quizCurrent.fi} = ${quizCurrent.ar}</div>`;
+  } else {
+    if (feedback) feedback.innerHTML = `<div style="color:#b91c1c;font-weight:bold;margin-top:8px;">❌ خطأ. الإجابة الصحيحة هي: ${quizCurrent.ar} (${quizCurrent.translit})</div>`;
+  }
+
+  if (scoreEl) scoreEl.textContent = `${quizScore} / ${quizTotal}`;
+  if (nextBtn) nextBtn.style.display = "inline-block";
+  speakDual(quizCurrent.fi, quizCurrent.ar);
 }
 
 async function initDatabase() {
@@ -637,214 +821,34 @@ async function initDatabase() {
     const baseCount = allEntries.filter(e => e.numId <= 250).length;
     const expCount = allEntries.filter(e => e.numId > 250).length;
 
-    document.getElementById("baseCountPill").textContent = `القاعدة الأساسية: ${baseCount}`;
-    document.getElementById("expCountPill").textContent = `التوسعة: ${expCount}`;
-    document.getElementById("tabLexicon").textContent = `2. المعجم الناطق (${allEntries.length})`;
-    statusEl.textContent = `✅ تم تحميل المعجم الكامل بنجاح (${allEntries.length} مدخلاً)`;
+    const basePill = document.getElementById("baseCountPill");
+    const expPill = document.getElementById("expCountPill");
+    const tabLex = document.getElementById("tabLexicon");
+
+    if (basePill) basePill.textContent = `القاعدة الأساسية: ${baseCount}`;
+    if (expPill) expPill.textContent = `التوسعة: ${expCount}`;
+    if (tabLex) tabLex.textContent = `2. المعجم الناطق (${allEntries.length} مدخلاً)`;
+
+    if (statusEl) {
+      statusEl.style.background = "#dcfce7";
+      statusEl.style.color = "#166534";
+      statusEl.textContent = `✅ تم تحميل المعجم الكامل بنجاح (${allEntries.length} مدخلاً)`;
+    }
 
     populateCategories();
     applyFilters();
     if (allEntries.length >= 4) nextQuestion();
   } catch (err) {
-    statusEl.style.background = "#fee2e2";
-    statusEl.style.color = "#991b1b";
-    statusEl.textContent = "⚠️ تعذر تحميل ملف المعجم الموحد v7.0 من المستودع.";
+    if (statusEl) {
+      statusEl.style.background = "#fee2e2";
+      statusEl.style.color = "#991b1b";
+      statusEl.textContent = "⚠️ تعذر تحميل ملف المعجم الموحد v7.0 من المستودع.";
+    }
     console.error(err);
   }
 }
 
-
-
-function populateCategories() {
-  const sel = document.getElementById("categoryFilter");
-  const cats = [...new Set(allEntries.map(e => e.category).filter(Boolean))];
-  cats.forEach(c => {
-    const opt = document.createElement("option");
-    opt.value = c;
-    opt.textContent = c;
-    sel.appendChild(opt);
-  });
-}
-
-function applyFilters() {
-  const q = document.getElementById("searchInput").value.trim().toLowerCase();
-  const cat = document.getElementById("categoryFilter").value;
-  const batch = document.getElementById("batchFilter").value;
-
-  filteredEntries = allEntries.filter(e => {
-    if (cat !== "ALL" && e.category !== cat) return false;
-    if (batch !== "ALL" && e.batch !== batch) return false;
-    if (q) {
-      const hay = `${e.formattedId} ${e.numId} ${e.fi} ${e.ar} ${e.root} ${e.note}`.toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
-
-  visibleLimit = 40;
-  renderEntries();
-}
-
-function renderEntries() {
-  const list = document.getElementById("entriesList");
-  const countEl = document.getElementById("shownCount");
-  const moreBtn = document.getElementById("loadMoreBtn");
-
-  const slice = filteredEntries.slice(0, visibleLimit);
-  countEl.textContent = `المعروض: ${filteredEntries.length} من ${allEntries.length}`;
-
-  if (slice.length === 0) {
-    list.innerHTML = `<div class="entry-card" style="text-align:center; color:var(--muted);">لا توجد نتائج مطابقة لعبارة البحث الحالية.</div>`;
-    moreBtn.style.display = "none";
-    return;
-  }
-
-  list.innerHTML = slice.map(e => {
-    const safeFi = e.fi.replace(/'/g, "\\'");
-    const safeAr = e.ar.replace(/'/g, "\\'");
-    const batchLabel = e.batch === "BASE" ? "القاعدة 1–250" : "التوسعة 251–500";
-    return `
-      <div class="entry-card">
-        <div class="entry-top">
-          <span class="id-tag">${e.formattedId}</span>
-          <span class="cat-tag">${batchLabel} • ${e.category}</span>
-        </div>
-        <div class="words-compare">
-          <div class="word-side ar">
-            <span class="word-main">${e.ar}</span>
-            <button class="speak-btn ar-btn" onclick="speakText('${safeAr}', 'ar-SA')">🔊 نطق عربي</button>
-          </div>
-          <button class="dual-btn" title="نطق مقارن مزدوج" onclick="speakPair('${safeFi}', '${safeAr}')">⇄</button>
-          <div class="word-side fi">
-            <span class="word-main">${e.fi}</span>
-            <button class="speak-btn fi-btn" onclick="speakText('${safeFi}', 'fi-FI')">🔊 Suomi</button>
-          </div>
-        </div>
-        <div class="entry-meta">
-          ${e.root ? `<strong>الجذر العربي:</strong> ${e.root} ` : ""}
-          ${e.note ? `${e.root ? "| " : ""}<strong>التحليل:</strong> ${e.note}` : (!e.root ? "<strong>المجال:</strong> " + e.category : "")}
-        </div>
-      </div>
-    `;
-  }).join("");
-
-  moreBtn.style.display = visibleLimit < filteredEntries.length ? "block" : "none";
-}
-
-function loadMore() {
-  visibleLimit += 40;
-  renderEntries();
-}
-
-/* TTS Functions */
-function speakText(text, lang, callback) {
-  if (!("speechSynthesis" in window)) {
-    alert("متصفحك لا يدعم النطق الصوتي المباشر.");
-    return;
-  }
-  window.speechSynthesis.cancel();
-  const clean = text.split("/")[0].trim();
-  const utter = new SpeechSynthesisUtterance(clean);
-  utter.lang = lang;
-  utter.rate = parseFloat(document.getElementById("speechRate").value) || 0.9;
-  if (callback) utter.onend = callback;
-  window.speechSynthesis.speak(utter);
-}
-
-function speakPair(fiWord, arWord) {
-  speakText(fiWord, "fi-FI", () => {
-    setTimeout(() => {
-      speakText(arWord, "ar-SA");
-    }, 280);
-  });
-}
-
-function testDualVoice() {
-  speakPair("kahvi", "قهوة");
-}
-
-/* Tabs */
-function switchTab(tabName, btn) {
-  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-  document.querySelectorAll(".section-panel").forEach(p => p.classList.remove("active"));
-  btn.classList.add("active");
-  document.getElementById("panel-" + tabName).classList.add("active");
-}
-
-/* Quiz Logic */
-function nextQuestion() {
-  if (allEntries.length < 4) return;
-  quizAnswered = false;
-  document.getElementById("quizFeedback").textContent = "";
-  document.getElementById("nextQBtn").style.display = "none";
-
-  const correctIdx = Math.floor(Math.random() * allEntries.length);
-  quizCurrent = allEntries[correctIdx];
-
-  const options = [quizCurrent];
-  while (options.length < 4) {
-    const r = allEntries[Math.floor(Math.random() * allEntries.length)];
-    if (!options.some(o => o.numId === r.numId)) options.push(r);
-  }
-  options.sort(() => Math.random() - 0.5);
-
-  const optsEl = document.getElementById("quizOptions");
-  optsEl.innerHTML = options.map(opt => `
-    <button class="quiz-opt" onclick="checkQuizAnswer(this, ${opt.numId})">${opt.ar}</button>
-  `).join("");
-
-  playCurrentQuizWord();
-}
-
-function playCurrentQuizWord() {
-  if (quizCurrent) speakText(quizCurrent.fi, "fi-FI");
-}
-
-function checkQuizAnswer(btn, chosenId) {
-  if (quizAnswered) return;
-  quizAnswered = true;
-  quizTotal++;
-
-  const fb = document.getElementById("quizFeedback");
-  if (chosenId === quizCurrent.numId) {
-    quizScore++;
-    btn.classList.add("correct");
-    fb.style.color = "#166534";
-    fb.textContent = `✅ أحسنت! الكلمة هي "${quizCurrent.fi}" (${quizCurrent.formattedId}) وتعني: ${quizCurrent.ar}`;
-  } else {
-    btn.classList.add("wrong");
-    fb.style.color = "#991b1b";
-    fb.textContent = `❌ إجابة غير صحيحة. الكلمة المسموعة هي "${quizCurrent.fi}" (${quizCurrent.formattedId}) ومقابلها: ${quizCurrent.ar}`;
-  }
-
-  document.getElementById("quizScore").textContent = `النتيجة: ${quizScore} / ${quizTotal}`;
-  document.getElementById("nextQBtn").style.display = "inline-block";
-}
-
-/* Language Toggle */
-function toggleLang() {
-  currentLang = currentLang === 'ar' ? 'en' : 'ar';
-  const isEn = currentLang === 'en';
-  document.documentElement.dir = isEn ? 'ltr' : 'rtl';
-  document.documentElement.lang = isEn ? 'en' : 'ar';
-  document.getElementById("langBtn").textContent = isEn ? "🌐 العربية" : "🌐 English";
-  document.getElementById("heroTitle").textContent = isEn
-    ? "Finnish–Arabic Comparative Phonetic & Semantic Lexicon (v7.0)"
-    : "المعجم المقارن الصوتي والدلالي الفنلندي–العربي (v7.0)";
-  document.getElementById("heroSub").textContent = isEn
-    ? "Interactive Platform with Auto-Merge (995 Entries) & Dual TTS (fi-FI / ar-SA)"
-    : "منصة تعليمية تفاعلية مدعومة بالدمج التلقائي (995 مدخلاً) والنطق الصوتي المزدوج (TTS)";
-  document.getElementById("ttsTitle").textContent = isEn
-    ? "🔊 Dual Text-to-Speech Engine (fi-FI / ar-SA)"
-    : "🔊 محرك النطق الصوتي المزدوج (fi-FI / ar-SA)";
-  document.getElementById("speedLabel").textContent = isEn ? "Speed:" : "السرعة:";
-  document.getElementById("testVoiceBtn").textContent = isEn ? "🔔 Test Dual Voice" : "🔔 اختبار الصوت المزدوج";
-  document.getElementById("tabLaws").textContent = isEn ? "1. Seven Laws Lab" : "1. مختبر القوانين السبعة";
-  document.getElementById("tabLexicon").textContent = isEn ? `2. Talking Lexicon (${allEntries.length})` : `2. المعجم الناطق (${allEntries.length} مدخلاً)`;
-  document.getElementById("tabQuiz").textContent = isEn ? "3. Auditory Deduction Quiz" : "3. تحدي الاستنتاج السمعي";
-}
-
-window.addEventListener("DOMContentLoaded", initDatabase);
+document.addEventListener("DOMContentLoaded", initDatabase);
 </script>
 </body>
 </html>
